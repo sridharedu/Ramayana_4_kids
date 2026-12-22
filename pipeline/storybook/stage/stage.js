@@ -18,6 +18,13 @@
     sacred_yaga: ['#3b242c', '#d96f2e', '#f5c258'],
     celestial_suspense: ['#1d2442', '#3c436f', '#e3b868'],
     cliffhanger_outro: ['#241e36', '#6b4560', '#f0b65a'],
+    celestial_mystery: ['#162447', '#2f4570', '#d8e4f2'],
+    divine_vaikuntha: ['#1e3a5f', '#6b9ac4', '#f7dca4'],
+    dark_tension: ['#261b2f', '#522e42', '#c76d56'],
+    tender_joy: ['#f3d6c8', '#d99fa0', '#6d7894'],
+    grand_celebration: ['#f5c768', '#d97242', '#7a3b57'],
+    childhood_play: ['#f8dc8c', '#ef8c66', '#67b0a8'],
+    cliffhanger_suspense: ['#2a1e30', '#69404b', '#e6a85c'],
   };
 
   let state = {

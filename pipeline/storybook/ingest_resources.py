@@ -247,13 +247,14 @@ def ingest_episode_resources(
             beat_num = b0 + offset
             bid = f"BEAT_{beat_num:02d}"
             tr = timing_by_id.get(bid)
+            ep_tag = ep_dir.name
             if tr is not None:
-                fname = f"ep1_b{beat_num:02d}_{_fmt_mmss(float(tr['start_sec']))}-{_fmt_mmss(float(tr['end_sec']))}.png"
+                fname = f"{ep_tag}_b{beat_num:02d}_{_fmt_mmss(float(tr['start_sec']))}-{_fmt_mmss(float(tr['end_sec']))}.png"
             else:
-                fname = f"ep1_b{beat_num:02d}.png"
+                fname = f"{ep_tag}_b{beat_num:02d}.png"
             dst = beats_dir / fname
             # Remove older untimestamped / differently-timestamped file for this same beat number.
-            for old in beats_dir.glob(f"ep1_b{beat_num:02d}*.png"):
+            for old in beats_dir.glob(f"{ep_tag}_b{beat_num:02d}*.png"):
                 if old.name != fname:
                     old.unlink()
             if overwrite or not dst.is_file():
@@ -269,6 +270,13 @@ def ingest_episode_resources(
             extracted.append(fname)
 
     _save_csv_rows(base_csv, rows)
+    if synced_csv.is_file():
+        img_by_id = {r["beat_id"]: r["image_file"] for r in rows}
+        srows = _load_csv_rows(synced_csv)
+        for sr in srows:
+            if sr["beat_id"] in img_by_id:
+                sr["image_file"] = img_by_id[sr["beat_id"]]
+        _save_csv_rows(synced_csv, srows)
     narration = _ingest_narration(audio_in_dir, ep_dir, overwrite=overwrite)
     sheet_path = (
         build_contact_sheet(beats_dir, rows, ep_out / "validation" / f"ramayanam_{ep_dir.name}_ingested_beats.png")

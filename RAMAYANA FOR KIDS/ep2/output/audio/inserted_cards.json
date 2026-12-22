@@ -1,0 +1,11 @@
+[
+  {
+    "card_id": "HOOK_BRANDING",
+    "after_beat": "BEAT_03",
+    "start_sec": 22.07,
+    "end_sec": 27.07,
+    "duration_sec": 5.0,
+    "sfx_cue": "chime_sparkle",
+    "music_mood": "joyful_adventure"
+  }
+]

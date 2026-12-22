@@ -49,12 +49,30 @@ MOOD_ALIASES: dict[str, list[str]] = {
     "tender_emotion": ["tender_emotion"],
     "celestial_suspense": ["celestial_suspense"],
     "cliffhanger_outro": ["cliffhanger_outro", "celestial_suspense"],
+    # EP02 mood aliases (all resolve to staged -16.0 LUFS kid-safe WAV beds)
+    "celestial_mystery": ["celestial_mystery", "mysterious_flute", "celestial_suspense"],
+    "divine_vaikuntha": ["divine_vaikuntha", "peaceful_garden", "noble_santoor"],
+    "dark_tension": ["dark_tension", "celestial_suspense"],
+    "tender_joy": ["tender_joy", "tender_emotion", "peaceful_garden"],
+    "grand_celebration": ["grand_celebration", "grand_regal", "joyful_adventure"],
+    "childhood_play": ["childhood_play", "playful_energy", "joyful_adventure"],
+    "cliffhanger_suspense": ["cliffhanger_suspense", "celestial_suspense"],
 }
 
 SFX_ALIASES: dict[str, list[str]] = {
     "breeze_leaves": ["breeze_leaves", "forest_birds"],
     "dry_wind": ["dry_wind", "wind_rush"],
     "soft_sigh_wind": ["soft_sigh_wind", "wind_rush"],
+    # EP02 SFX aliases
+    "ocean_waves_soft": ["ocean_waves_soft", "water_ripple"],
+    "tense_strings": ["tense_strings", "tense_timpani"],
+    "deep_drum_boom": ["deep_drum_boom", "tense_timpani"],
+    "divine_chime": ["divine_chime", "soft_chime"],
+    "celestial_chimes": ["celestial_chimes", "chime_sparkle"],
+    "fire_whoosh_chime": ["fire_whoosh_chime", "fire_crackle"],
+    "dramatic_horn_soft": ["dramatic_horn_soft", "royal_horn_soft"],
+    "divine_flute_swell": ["divine_flute_swell", "harp_shimmer"],
+    "child_giggle_soft": ["child_giggle_soft", "soft_chime"],
 }
 
 RAGA_SCALES: dict[str, list[float]] = {
@@ -72,6 +90,13 @@ RAGA_SCALES: dict[str, list[float]] = {
     "sacred_yaga": [196.00, 261.63, 293.66, 392.00, 440.00],
     "celestial_suspense": [146.83, 220.00, 233.08, 293.66, 329.63],
     "cliffhanger_outro": [146.83, 220.00, 261.63, 293.66, 349.23],
+    "celestial_mystery": [196.00, 261.63, 293.66, 329.63, 392.00],
+    "divine_vaikuntha": [220.00, 261.63, 329.63, 392.00, 440.00, 523.25],
+    "dark_tension": [146.83, 196.00, 220.00, 233.08, 293.66],
+    "tender_joy": [261.63, 293.66, 329.63, 392.00, 493.88],
+    "grand_celebration": [293.66, 329.63, 369.99, 440.00, 523.25, 587.33],
+    "childhood_play": [329.63, 392.00, 440.00, 523.25, 587.33, 659.25],
+    "cliffhanger_suspense": [146.83, 220.00, 233.08, 293.66, 349.23],
 }
 
 
@@ -268,6 +293,34 @@ def synth_sfx(cue: str, dur_cap: float = 4.0, seed: int = 77) -> np.ndarray:
         f = 78.0 - 18.0 * np.minimum(1.0, t / 0.8)
         s = np.sin(np.cumsum(2 * math.pi * f / SR)) * np.exp(-t * 1.4) * 0.6
         return np.stack([s, s], axis=1)
+    if cue == "festive_drums_soft":
+        out = np.zeros((n, 2), dtype=np.float64)
+        for step, bt in enumerate(np.arange(0.05, max(0.2, dur - 0.12), 0.34)):
+            i0 = int(bt * SR)
+            m = min(n - i0, int(0.18 * SR))
+            if m <= 8:
+                continue
+            lt = np.arange(m, dtype=np.float64) / SR
+            f = 135.0 if step % 2 == 0 else 225.0
+            hit = np.sin(2 * math.pi * (f * np.exp(-lt * 8.0)) * lt) * np.exp(-lt * 22.0) * 0.42
+            out[i0 : i0 + m, 0] += hit * (0.95 if step % 2 == 0 else 0.72)
+            out[i0 : i0 + m, 1] += hit * (0.72 if step % 2 == 0 else 0.95)
+        return out
+    if cue == "playful_flute":
+        out = np.zeros((n, 2), dtype=np.float64)
+        notes = [523.25, 587.33, 659.25, 783.99, 659.25]
+        for idx, f in enumerate(notes):
+            i0 = int(idx * 0.24 * SR)
+            m = min(n - i0, int(0.32 * SR))
+            if m <= 8:
+                continue
+            lt = np.arange(m, dtype=np.float64) / SR
+            env = np.sin(np.minimum(1.0, lt / 0.04) * math.pi * 0.5) * np.exp(-lt * 5.2)
+            vib = 1.0 + 0.006 * np.sin(2 * math.pi * 5.5 * lt)
+            s = (np.sin(2 * math.pi * f * vib * lt) + 0.16 * np.sin(4 * math.pi * f * lt)) * env * 0.28
+            out[i0 : i0 + m, 0] += s * 0.85
+            out[i0 : i0 + m, 1] += s * 0.95
+        return out
     return np.zeros((n, 2), dtype=np.float64)
 
 

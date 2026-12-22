@@ -1,0 +1,600 @@
+================================================================================
+ACHCHA TELUGU RAMAYANAMU — BALA KANDA (EPISODE 02 MASTER PRODUCTION & VIDEO FILE)
+================================================================================
+SOURCE TEXT:    Kuchimanchi Timmakavi's Achcha Telugu Ramayanamu (Verses 34–61)
+EPISODE TITLE:  The Cosmic Rescue Plan, Divine Payasam & Birth of Four Princes
+TARGET LENGTH:  ~6.0 to 8.0 Minutes Video (48 Word-Synced Beats | 1080p 60fps)
+NARRATOR VOICE: Male Voice — Modern, Fun, Enthusiastic Telugu Father ("నాన్న / Dad")
+ART STYLE LOCK: Style 08 — Lineless Digital Gouache Character & World Art
+SPATIAL LOCK:   Finite Single-Layer Stage Composition (Zero Vanishing-Point Sprawl)
+RENDER STACK:   Python 3.12 + HTML5 Canvas + Playwright + FFmpeg (Optional CapCut Polish)
+CHARACTER REF:  watermarked_img_714860416424768992.png (Young girl with red ribbons)
+================================================================================
+
+
+================================================================================
+SECTION 1: PRODUCTION-GRADE VIDEO GENERATION ARCHITECTURE & EPISODE 2 PACING
+================================================================================
+1. EPISODE 02 EMOTIONAL ARC & VISUAL RHYTHM:
+   - Act I (Beats 01–04 | Hook & Recap): High-stakes cosmic suspense at the
+     Milky Ocean (Ksheera Sagara) transitioning into Dad & Daughter's recap.
+   - Act II (Beats 05–18 | Vaikuntha & Ravana's Terror): Majestic, glowing
+     celestial gold-and-indigo tones as Devas describe Ravana's tyranny and
+     Lord Vishnu unveils His master plan (incarnating as 4 princes + Vanaras).
+   - Act III (Beats 19–30 | Agni's Golden Bowl & Divine Payasam): Warm, glowing
+     sacred fire amber transitioning into soft, tender royal palace pastels as
+     the three queens receive the sacred Payasam.
+   - Act IV (Beats 31–48 | Sri Rama Navami & Royal Childhood): Joyful, vibrant,
+     celebratory colors—astrological stars, baby cradles, palace charity, and
+     playful toddler princes with tiger-claw lockets and anklets.
+
+2. CAMERA CHOREOGRAPHY & 2.5D OVERLAYS (MAPPED IN SECTION 5 CSV):
+   - Use cosine ease-in/ease-out on all [PUSH_IN], [PULL_OUT], [PAN_LEFT],
+     [PAN_RIGHT], and [BREATHE] moves.
+   - Pair cosmic/heaven scenes with [STAR_TWINKLE], Yaga/Payasam scenes with
+     [EMBERS_UP] or [DUST_MOTES], and royal birth celebrations with
+     [PETALS_DRIFT].
+
+
+================================================================================
+SECTION 2: CINEMATIC STORY (HOOK + MODERN TELUGU FATHER "FUN WALK")
+================================================================================
+
+[HOOK]
+ఒక్క సెకన్ ఆగండి ఛాంప్స్! పాల సముద్రం మధ్యలో ఒక పెద్ద శేషనాగు పాన్పు మీద సాక్షాత్తు శ్రీమహావిష్ణువు విశ్రాంతి తీసుకుంటున్నారు... కానీ అక్కడికి దేవతలందరూ వణికిపోతూ, చేతులు జోడించి "మమ్మల్ని కాపాడండి స్వామీ!" అని వేడుకుంటున్నారు! అసలు ముల్లోకాలను గడగడలాడిస్తున్న ఆ పది తలల విలన్ ఎవరు? అయోధ్యలో దశరథ మహారాజు చేస్తున్న యాగానికీ, విష్ణుమూర్తి తీసుకోబోయే ఆ super human avatar కీ ఉన్న connection ఏంటి?
+
+వెల్‌కమ్ బ్యాక్ ఛాంప్స్! మన రామాయణం time-travel fun walk లో ఇవాళ Episode 2 కి వచ్చేసాం! Last episode లో మనం ఎక్కడ ఆపామో గుర్తుంది కదా? అయోధ్యలో దశరథ మహారాజు పుత్రకామేష్టి యాగం మొదలుపెట్టారు... సరిగ్గా అదే టైమ్ లో దేవతలందరూ బ్రహ్మదేవుడిని కలుసుకున్నారు!
+
+బ్రహ్మదేవుడు వాళ్ల బాధంతా విని—"పదండి! మనందరం కలిసి పాల సముద్రానికి వెళ్లి ఆ శ్రీమహావిష్ణువునే వేడుకుందాం!" అని వాళ్లందరినీ తీసుకుని క్షీరసాగరానికి వెళ్లారు.
+
+అక్కడ చూస్తే ఎంత అద్భుతంగా ఉందో తెలుసా? తెల్లని పాల అలల మధ్య, మెరిసే ఆదిశేషుని పాన్పు మీద, బంగారు పీతాంబరం కట్టుకుని, చేతిలో శంఖం-చక్రం ధరించి, నల్లని వర్షపు మేఘం లాంటి అందమైన రూపంతో శ్రీమహావిష్ణువు ప్రశాంతంగా పడుకుని ఉన్నారు!
+
+దేవతలందరూ దూరం నుంచే భక్తితో నమస్కరించి—"ఓ జగన్నాథా! కోటి సూర్యుల తేజస్సు గలవాడా! గరుడ వాహనా! మా కష్టం చెప్పుకోవడానికి నీ దగ్గరికి వచ్చాము!" అని ప్రార్థించారు.
+
+అప్పుడు వాళ్లు అసలు విషయం చెప్పారు—"స్వామీ! బ్రహ్మదేవుడి వరం పొందిన ఆ పది తలల రావణాసురుడు గర్వంతో ముల్లోకాలను జయించేశాడు! వాడి భయంతో స్వర్గంలో ఇంద్రుడికి నిద్ర లేదు, అగ్నిదేవుడికి ఆకలి లేదు, యమధర్మరాజు కూడా పక్కకు తప్పుకున్నాడు! సముద్రపు రాజు వరుణుడు, గాలి దేవుడు వాయువు, చివరికి కుబేరుడు కూడా వాడి ముందు నిలబడలేకపోతున్నారు! మమ్మల్ని ఈ రాక్షస బాధ నుండి కాపాడు స్వామీ!" అని వేడుకున్నారు.
+
+దేవతల మాటలు వినగానే, సుదర్శన చక్రధారి అయిన విష్ణుమూర్తి చిరునవ్వుతో—"దేవతలారా! ఇక మీరు అస్సలు భయపడకండి! ఆ రావణుడికి మనుషుల చేతిలోనే మరణం ఉంది. కాబట్టి నేను భూమ్మీద అయోధ్యను పాలించే దశరథ మహారాజు ముగ్గురు రాణులకు నాలుగు అంశలుగా, అంటే నలుగురు కొడుకులుగా పుట్టబోతున్నాను! మీరందరూ నాకు సహాయం చేయడానికి అడవుల్లో బలమైన వానర వీరులుగా పుట్టండి!" అని అభయమిచ్చారు.
+
+వావ్! ఆ మాట వినగానే దేవతలందరూ ఫుల్ హ్యాపీగా తిరిగి వెళ్లిపోయారు!
+
+ఇక సరిగ్గా అదే సమయంలో భూమ్మీద అయోధ్యలో ఏం జరిగిందో తెలుసా? దశరథ మహారాజు చేసిన పుత్రకామేష్టి యాగం దిగ్విజయంగా పూర్తయింది! వెంటనే ఆ యజ్ఞగుండం నుండి అగ్నిదేవుడు ప్రత్యక్షమై, ఒక మెరిసిపోయే బంగారు పాత్రలో అమృతం లాంటి దివ్య పాయసాన్ని తీసుకువచ్చి—"మహారాజా! ఇది దేవతలు పంపిన ప్రసాదం. దీనిని నీ ముగ్గురు రాణులకు పంచి ఇవ్వు!" అని ఇచ్చి అదృశ్యమయ్యారు!
+
+దశరథ మహారాజు ఎంతో సంతోషంతో ఆ పాయసాన్ని కౌసల్య, కైకేయి, సుమిత్రలకు పంచి ఇచ్చారు. అది తిన్న కొద్దికాలానికే ముగ్గురు రాణులు గర్భవతులయ్యారు!
+
+వాళ్ల కడుపులో సాక్షాత్తు ముల్లోకాలను ఏలే ఆ మహావిష్ణువే పెరుగుతున్నాడు కదా! అందుకే వాళ్ల ముఖాల్లో ఒక కొత్త కాంతి, కళ్లలో ఒక దివ్యమైన తేజస్సు మెరిసిపోయింది. అటు స్వర్గంలో దేవతల ముఖాల్లో ఉన్న భయం మాయమై వెలుగు రాగానే, ఇటు అయోధ్యలో రాణుల ముఖాలు కూడా పున్నమి చంద్రుడిలా వెలిగిపోయాయి!
+
+అలా తొమ్మిది నెలలు నిండాయి... ఇక ఆ శుభఘడియ రానే వచ్చింది!
+
+చైత్ర మాసం, శుక్ల పక్షం, నవమి తిథి... పునర్వసు నక్షత్రం, కర్కాటక లగ్నంలో, గ్రహాలన్నీ ఎంతో శుభస్థానాల్లో ఉన్న ఆ అద్భుతమైన సమయంలో—మొదట కౌసల్యాదేవి సాక్షాత్తు ఆ శ్రీరామచంద్రుడికి జన్మనిచ్చింది! ఆ తర్వాత కైకేయికి భరతుడు, సుమిత్రాదేవికి లక్ష్మణుడు, శత్రుఘ్నుడు జన్మించారు!
+
+ఒకేసారి నలుగురు రాజకుమారులు పుట్టడంతో అయోధ్య నగరమంతా ఒక పెద్ద పండుగలా మారిపోయింది! దశరథ మహారాజు ఆనందానికి అవధులే లేవు! ఆయన పేదలకు, పండితులకు బంగారం, రత్నాలు, పట్టుబట్టలు, ఆవులు లెక్కలేనన్ని దానం చేశారు! పదకొండవ రోజున నలుగురు చిన్నారులకు ఎంతో వైభవంగా నామకరణం చేసి, పెద్ద ఎత్తున విందులు ఏర్పాటు చేశారు.
+
+ఇక ఆ నలుగురు బుజ్జి రాకుమారులు రోజుకొక అందంతో పెరుగుతూ ఉంటే చూడటానికి రెండు కళ్లూ సరిపోయేవి కావు! వాళ్ల నుదుటన చిన్న చందమామ లాంటి కస్తూరి బొట్టు, చేతులకు బంగారు మురుగులు, కెంపుల ఉంగరాలు, నడుముకు రత్నాల మొలత్రాడు, మెడలో పులిగోరు పతకాలు, తెల్లని ముత్యాల హారాలు, చెవులకు మాణిక్యపు పోగులు!
+
+వాళ్లు బుడిబుడి అడుగులు వేస్తూ, ముద్దుముద్దు మాటలు మాట్లాడుతూ రాజభవనంలో ఆడుకుంటుంటే—దశరథ మహారాజు, ముగ్గురు తల్లులు చూసి మురిసిపోయేవాళ్లు! గురువైన వశిష్ఠ మహర్షి వాళ్లకు చిన్నప్పటి నుంచే చదువు, విలువిద్య, సకల శాస్త్రాలు నేర్పించారు.
+
+అంతా ఎంతో ప్రశాంతంగా, సంతోషంగా సాగిపోతోంది ఛాంప్స్... కానీ ఒకరోజు అయోధ్య రాజభవన ద్వారం దగ్గరికి ఒక సింహం లాంటి మహాతేజస్సు గల గొప్ప ఋషి అడుగుపెట్టారు! ఆయన రాకతో రామాయణ కథ అసలు మలుపు తిరగబోతోంది!
+
+అసలు అయోధ్యకు వచ్చిన ఆ పవర్‌ఫుల్ మహర్షి ఎవరు? ఆయన దశరథ మహారాజును ఏం అడగబోతున్నారు? అది మనం Episode 3 లో చూద్దాం!
+
+
+================================================================================
+SECTION 3: TTS-READY SSML (MALE / FATHER VOICE — AMAZON POLLY / GOOGLE TTS)
+================================================================================
+
+<speak version="1.0" xml:lang="te-IN">
+
+<p>
+<emphasis level="strong">ఒక్క సెకన్ ఆగండి ఛాంప్స్!</emphasis>
+<break time="400ms"/>
+పాల సముద్రం మధ్యలో ఒక పెద్ద శేషనాగు పాన్పు మీద సాక్షాత్తు శ్రీమహావిష్ణువు విశ్రాంతి తీసుకుంటున్నారు...
+<break time="300ms"/>
+కానీ అక్కడికి దేవతలందరూ వణికిపోతూ, చేతులు జోడించి, మమ్మల్ని కాపాడండి స్వామీ! అని వేడుకుంటున్నారు!
+<break time="400ms"/>
+అసలు ముల్లోకాలను గడగడలాడిస్తున్న ఆ పది తలల విలన్ ఎవరు?
+అయోధ్యలో దశరథ మహారాజు చేస్తున్న యాగానికీ, విష్ణుమూర్తి తీసుకోబోయే ఆ super human avatar కీ ఉన్న connection ఏంటి?
+</p>
+
+<break time="700ms"/>
+
+<p>
+వెల్‌కమ్ బ్యాక్ ఛాంప్స్!
+<break time="300ms"/>
+మన రామాయణం time-travel fun walk లో ఇవాళ Episode 2 కి వచ్చేసాం!
+<break time="400ms"/>
+Last episode లో మనం ఎక్కడ ఆపామో గుర్తుంది కదా?
+అయోధ్యలో దశరథ మహారాజు పుత్రకామేష్టి యాగం మొదలుపెట్టారు...
+సరిగ్గా అదే టైమ్ లో దేవతలందరూ బ్రహ్మదేవుడిని కలుసుకున్నారు!
+</p>
+
+<break time="500ms"/>
+
+<p>
+బ్రహ్మదేవుడు వాళ్ల బాధంతా విని...
+పదండి! మనందరం కలిసి పాల సముద్రానికి వెళ్లి ఆ శ్రీమహావిష్ణువునే వేడుకుందాం!
+అని వాళ్లందరినీ తీసుకుని క్షీరసాగరానికి వెళ్లారు.
+</p>
+
+<break time="500ms"/>
+
+<p>
+అక్కడ చూస్తే ఎంత అద్భుతంగా ఉందో తెలుసా?
+<break time="300ms"/>
+తెల్లని పాల అలల మధ్య,
+మెరిసే ఆదిశేషుని పాన్పు మీద,
+బంగారు పీతాంబరం కట్టుకుని,
+చేతిలో శంఖం, చక్రం ధరించి,
+నల్లని వర్షపు మేఘం లాంటి అందమైన రూపంతో శ్రీమహావిష్ణువు ప్రశాంతంగా పడుకుని ఉన్నారు!
+</p>
+
+<break time="500ms"/>
+
+<p>
+దేవతలందరూ దూరం నుంచే భక్తితో నమస్కరించి...
+ఓ జగన్నాథా! కోటి సూర్యుల తేజస్సు గలవాడా! గరుడ వాహనా!
+మా కష్టం చెప్పుకోవడానికి నీ దగ్గరికి వచ్చాము! అని ప్రార్థించారు.
+</p>
+
+<break time="500ms"/>
+
+<p>
+అప్పుడు వాళ్లు అసలు విషయం చెప్పారు...
+<break time="300ms"/>
+స్వామీ! బ్రహ్మదేవుడి వరం పొందిన ఆ పది తలల రావణాసురుడు గర్వంతో ముల్లోకాలను జయించేశాడు!
+<break time="400ms"/>
+వాడి భయంతో స్వర్గంలో ఇంద్రుడికి నిద్ర లేదు,
+అగ్నిదేవుడికి ఆకలి లేదు,
+యమధర్మరాజు కూడా పక్కకు తప్పుకున్నాడు!
+<break time="300ms"/>
+సముద్రపు రాజు వరుణుడు, గాలి దేవుడు వాయువు, చివరికి కుబేరుడు కూడా వాడి ముందు నిలబడలేకపోతున్నారు!
+మమ్మల్ని ఈ రాక్షస బాధ నుండి కాపాడు స్వామీ! అని వేడుకున్నారు.
+</p>
+
+<break time="600ms"/>
+
+<p>
+దేవతల మాటలు వినగానే, సుదర్శన చక్రధారి అయిన విష్ణుమూర్తి చిరునవ్వుతో...
+<break time="300ms"/>
+దేవతలారా! ఇక మీరు అస్సలు భయపడకండి!
+ఆ రావణుడికి మనుషుల చేతిలోనే మరణం ఉంది.
+<break time="400ms"/>
+కాబట్టి నేను భూమ్మీద అయోధ్యను పాలించే దశరథ మహారాజు ముగ్గురు రాణులకు నాలుగు అంశలుగా,
+అంటే నలుగురు కొడుకులుగా పుట్టబోతున్నాను!
+<break time="400ms"/>
+మీరందరూ నాకు సహాయం చేయడానికి అడవుల్లో బలమైన వానర వీరులుగా పుట్టండి! అని అభయమిచ్చారు.
+</p>
+
+<break time="500ms"/>
+
+<p>
+వావ్! ఆ మాట వినగానే దేవతలందరూ ఫుల్ హ్యాపీగా తిరిగి వెళ్లిపోయారు!
+</p>
+
+<break time="600ms"/>
+
+<p>
+ఇక సరిగ్గా అదే సమయంలో భూమ్మీద అయోధ్యలో ఏం జరిగిందో తెలుసా?
+<break time="400ms"/>
+దశరథ మహారాజు చేసిన పుత్రకామేష్టి యాగం దిగ్విజయంగా పూర్తయింది!
+<break time="300ms"/>
+వెంటనే ఆ యజ్ఞగుండం నుండి అగ్నిదేవుడు ప్రత్యక్షమై,
+ఒక మెరిసిపోయే బంగారు పాత్రలో అమృతం లాంటి దివ్య పాయసాన్ని తీసుకువచ్చి...
+<break time="300ms"/>
+మహారాజా! ఇది దేవతలు పంపిన ప్రసాదం. దీనిని నీ ముగ్గురు రాణులకు పంచి ఇవ్వు! అని ఇచ్చి అదృశ్యమయ్యారు!
+</p>
+
+<break time="500ms"/>
+
+<p>
+దశరథ మహారాజు ఎంతో సంతోషంతో ఆ పాయసాన్ని కౌసల్య, కైకేయి, సుమిత్రలకు పంచి ఇచ్చారు.
+<break time="400ms"/>
+అది తిన్న కొద్దికాలానికే ముగ్గురు రాణులు గర్భవతులయ్యారు!
+</p>
+
+<break time="500ms"/>
+
+<p>
+వాళ్ల కడుపులో సాక్షాత్తు ముల్లోకాలను ఏలే ఆ మహావిష్ణువే పెరుగుతున్నాడు కదా!
+అందుకే వాళ్ల ముఖాల్లో ఒక కొత్త కాంతి, కళ్లలో ఒక దివ్యమైన తేజస్సు మెరిసిపోయింది.
+<break time="400ms"/>
+అటు స్వర్గంలో దేవతల ముఖాల్లో ఉన్న భయం మాయమై వెలుగు రాగానే,
+ఇటు అయోధ్యలో రాణుల ముఖాలు కూడా పున్నమి చంద్రుడిలా వెలిగిపోయాయి!
+</p>
+
+<break time="600ms"/>
+
+<p>
+అలా తొమ్మిది నెలలు నిండాయి...
+<break time="400ms"/>
+ఇక ఆ శుభఘడియ రానే వచ్చింది!
+</p>
+
+<break time="500ms"/>
+
+<p>
+చైత్ర మాసం, శుక్ల పక్షం, నవమి తిథి... పునర్వసు నక్షత్రం, కర్కాటక లగ్నంలో,
+గ్రహాలన్నీ ఎంతో శుభస్థానాల్లో ఉన్న ఆ అద్భుతమైన సమయంలో...
+<break time="400ms"/>
+మొదట కౌసల్యాదేవి సాక్షాత్తు ఆ <emphasis level="strong">శ్రీరామచంద్రుడికి</emphasis> జన్మనిచ్చింది!
+<break time="400ms"/>
+ఆ తర్వాత కైకేయికి <emphasis level="moderate">భరతుడు</emphasis>,
+సుమిత్రాదేవికి <emphasis level="moderate">లక్ష్మణుడు, శత్రుఘ్నుడు</emphasis> జన్మించారు!
+</p>
+
+<break time="500ms"/>
+
+<p>
+ఒకేసారి నలుగురు రాజకుమారులు పుట్టడంతో అయోధ్య నగరమంతా ఒక పెద్ద పండుగలా మారిపోయింది!
+<break time="400ms"/>
+దశరథ మహారాజు ఆనందానికి అవధులే లేవు!
+ఆయన పేదలకు, పండితులకు బంగారం, రత్నాలు, పట్టుబట్టలు, ఆవులు లెక్కలేనన్ని దానం చేశారు!
+<break time="400ms"/>
+పదకొండవ రోజున నలుగురు చిన్నారులకు ఎంతో వైభవంగా నామకరణం చేసి, పెద్ద ఎత్తున విందులు ఏర్పాటు చేశారు.
+</p>
+
+<break time="500ms"/>
+
+<p>
+ఇక ఆ నలుగురు బుజ్జి రాకుమారులు రోజుకొక అందంతో పెరుగుతూ ఉంటే చూడటానికి రెండు కళ్లూ సరిపోయేవి కావు!
+<break time="300ms"/>
+వాళ్ల నుదుటన చిన్న చందమామ లాంటి కస్తూరి బొట్టు,
+చేతులకు బంగారు మురుగులు, కెంపుల ఉంగరాలు,
+<break time="300ms"/>
+నడుముకు రత్నాల మొలత్రాడు,
+మెడలో పులిగోరు పతకాలు, తెల్లని ముత్యాల హారాలు,
+చెవులకు మాణిక్యపు పోగులు!
+</p>
+
+<break time="500ms"/>
+
+<p>
+వాళ్లు బుడిబుడి అడుగులు వేస్తూ, ముద్దుముద్దు మాటలు మాట్లాడుతూ రాజభవనంలో ఆడుకుంటుంటే...
+దశరథ మహారాజు, ముగ్గురు తల్లులు చూసి మురిసిపోయేవాళ్లు!
+<break time="400ms"/>
+గురువైన వశిష్ఠ మహర్షి వాళ్లకు చిన్నప్పటి నుంచే చదువు, విలువిద్య, సకల శాస్త్రాలు నేర్పించారు.
+</p>
+
+<break time="600ms"/>
+
+<p>
+అంతా ఎంతో ప్రశాంతంగా, సంతోషంగా సాగిపోతోంది ఛాంప్స్...
+<break time="400ms"/>
+కానీ ఒకరోజు అయోధ్య రాజభవన ద్వారం దగ్గరికి ఒక సింహం లాంటి మహాతేజస్సు గల గొప్ప ఋషి అడుగుపెట్టారు!
+ఆయన రాకతో రామాయణ కథ అసలు మలుపు తిరగబోతోంది!
+</p>
+
+<break time="500ms"/>
+
+<p>
+అసలు అయోధ్యకు వచ్చిన ఆ పవర్‌ఫుల్ మహర్షి ఎవరు?
+ఆయన దశరథ మహారాజును ఏం అడగబోతున్నారు?
+<break time="400ms"/>
+అది మనం Episode 3 లో చూద్దాం!
+</p>
+
+</speak>
+
+
+================================================================================
+SECTION 4: 48 GRANULAR WORD-TO-OBJECT STYLE 08 PROMPTS + MOTION CHOREOGRAPHY
+================================================================================
+
+--------------------------------------------------------------------------------
+PART A: THE MILKY OCEAN HOOK & RECAP (BEATS 01–06)
+--------------------------------------------------------------------------------
+
+BEAT 01 | 00:00.00 --> 00:06.50 (6.50s) | File: ep2_b01.png | CHAR_REF: NO
+- Spoken Cue: "ఒక్క సెకన్ ఆగండి ఛాంప్స్! పాల సముద్రం మధ్యలో ఒక పెద్ద శేషనాగు పాన్పు మీద సాక్షాత్తు శ్రీమహావిష్ణువు విశ్రాంతి తీసుకుంటున్నారు..."
+- Motion & FX:  PULL_OUT (1.08->1.00) + BEAT_PULSE | Overlay: STAR_TWINKLE | Cut: FADE_IN | SFX: ocean_waves_soft
+- Image Prompt:
+  Minimalist lineless digital gouache illustration in Style 08 (matching LQTsbgXkaw.jpg and watermarked_img_714860416424768992.png). Amidst gentle, swirling white-and-pearlescent waves of the Milky Ocean (Ksheera Sagara), Lord Vishnu with serene rain-cloud blue skin, a golden crown, and glowing yellow silk pitambara reclines peacefully on the coiled golden-white serpent Adishesha. Purely lineless painting, zero black outlines, velvety matte gouache texture, calm starry sky with 45% negative space. No text in the image.
+
+BEAT 02 | 00:06.50 --> 00:12.50 (6.00s) | File: ep2_b02.png | CHAR_REF: NO
+- Spoken Cue: "కానీ అక్కడికి దేవతలందరూ వణికిపోతూ, చేతులు జోడించి, మమ్మల్ని కాపాడండి స్వామీ! అని వేడుకుంటున్నారు!"
+- Motion & FX:  PUSH_IN (1.00->1.07) | Overlay: STAR_TWINKLE | Cut: DISSOLVE_350MS | SFX: tense_strings
+- Image Prompt:
+  Medium close-up lineless digital gouache illustration in Style 08. Standing on a soft cloud edge above the Milky Ocean, three celestial Devas in golden crowns and silk robes press their palms together in urgent, trembling prayer with worried expressions. Purely lineless painting, zero black outlines, velvety matte gouache texture, twilight-indigo backdrop. No text in the image.
+
+BEAT 03 | 00:12.50 --> 00:18.50 (6.00s) | File: ep2_b03.png | CHAR_REF: NO
+- Spoken Cue: "అసలు ముల్లోకాలను గడగడలాడిస్తున్న ఆ పది తలల విలన్ ఎవరు? విష్ణుమూర్తి తీసుకోబోయే ఆ super human avatar కీ ఉన్న connection ఏంటి?"
+- Motion & FX:  PUSH_IN (1.00->1.08) | Overlay: EMBERS_UP | Cut: HARD_CUT | SFX: deep_drum_boom
+- Image Prompt:
+  Minimalist lineless digital gouache illustration in Style 08. A dramatic, stylized silhouette of a towering ten-headed demon king (Ravana) crowned in dark gold standing against a dusky crimson-and-indigo sky, isolated on a single shallow foreground stage. Purely lineless painting, zero black outlines, velvety matte chalky gouache texture, 45% clean negative space. No text in the image.
+
+BEAT 04 | 00:18.50 --> 00:25.00 (6.50s) | File: ep2_b04.png | CHAR_REF: YES
+- Spoken Cue: "వెల్‌కమ్ బ్యాక్ ఛాంప్స్! మన రామాయణం time-travel fun walk లో ఇవాళ Episode 2 కి వచ్చేసాం!"
+- Motion & FX:  PULL_OUT (1.07->1.00) | Overlay: PETALS_DRIFT | Cut: DISSOLVE_350MS | SFX: upbeat_strum
+- Image Prompt:
+  Medium close-up lineless digital gouache character portrait in Style 08 (matching watermarked_img_714860416424768992.png). The cheerful Indian father in a cream kurta and his young daughter (dark pigtails tied in red ribbons, terracotta-saffron wrap) smile warmly toward the viewer with welcoming waves on a sunlit courtyard terrace. Purely lineless painting, zero black outlines, velvety matte gouache texture. No text in the image.
+
+BEAT 05 | 00:25.00 --> 00:31.50 (6.50s) | File: ep2_b05.png | CHAR_REF: NO
+- Spoken Cue: "Last episode లో మనం ఎక్కడ ఆపామో గుర్తుంది కదా? అయోధ్యలో దశరథ మహారాజు పుత్రకామేష్టి యాగం మొదలుపెట్టారు..."
+- Motion & FX:  BREATHE (1.00->1.04) | Overlay: EMBERS_UP | Cut: DISSOLVE_350MS | SFX: fire_crackle
+- Image Prompt:
+  Minimalist lineless digital gouache illustration in Style 08. Maharaja Dasharatha and young Sage Rishyashringa seated beside a sacred brick fire altar where bright golden flames rise gently toward a sunlit pavilion ceiling. Purely lineless painting, zero black outlines, velvety matte gouache texture, clean cream backdrop. No text in the image.
+
+BEAT 06 | 00:31.50 --> 00:38.50 (7.00s) | File: ep2_b06.png | CHAR_REF: NO
+- Spoken Cue: "బ్రహ్మదేవుడు వాళ్ల బాధంతా విని... పదండి! మనందరం కలిసి పాల సముద్రానికి వెళ్లి ఆ శ్రీమహావిష్ణువునే వేడుకుందాం! అని క్షీరసాగరానికి వెళ్లారు."
+- Motion & FX:  PAN_RIGHT | Overlay: STAR_TWINKLE | Cut: DISSOLVE_350MS | SFX: harp_shimmer
+- Image Prompt:
+  Minimalist lineless digital gouache illustration in Style 08. Four-faced Lord Brahma seated on a pink lotus glides gracefully across soft golden clouds, leading a group of celestial Devas toward a luminous pearlescent horizon. Purely lineless painting, zero black outlines, velvety matte gouache texture, calm pastel-indigo sky. No text in the image.
+
+--------------------------------------------------------------------------------
+PART B: VAIKUNTHA VISION & RAVANA'S TERROR (VERSES 34–46 | BEATS 07–18)
+--------------------------------------------------------------------------------
+
+BEAT 07 | 00:38.50 --> 00:44.00 (5.50s) | File: ep2_b07.png | CHAR_REF: NO
+- Spoken Cue: "అక్కడ చూస్తే ఎంత అద్భుతంగా ఉందో తెలుసా? తెల్లని పాల అలల మధ్య, మెరిసే ఆదిశేషుని పాన్పు మీద..."
+- Motion & FX:  PAN_LEFT | Overlay: STAR_TWINKLE | Cut: HARD_CUT | SFX: ocean_waves_soft
+- Image Prompt:
+  Close-up lineless digital gouache illustration in Style 08. Soft, luminous white-and-cream waves of the Milky Ocean curling gently beneath the majestic, multi-hooded golden-white serpent Adishesha. Purely lineless painting, zero black outlines, velvety matte gouache texture, 45% negative space. No text in the image.
+
+BEAT 08 | 00:44.00 --> 00:50.50 (6.50s) | File: ep2_b08.png | CHAR_REF: NO
+- Spoken Cue: "బంగారు పీతాంబరం కట్టుకుని, చేతిలో శంఖం, చక్రం ధరించి, నల్లని వర్షపు మేఘం లాంటి అందమైన రూపంతో శ్రీమహావిష్ణువు ప్రశాంతంగా పడుకుని ఉన్నారు!"
+- Motion & FX:  PUSH_IN (1.00->1.08) | Overlay: DUST_MOTES | Cut: HARD_CUT | SFX: divine_chime
+- Image Prompt:
+  Close-up lineless digital gouache portrait in Style 08. Lord Vishnu with soft rain-cloud blue skin, a lotus-petal smile, golden crown, and glowing yellow silk garments holding a pearlescent conch shell (Shankha) and radiant golden Sudarshana Chakra. Purely lineless painting, zero black outlines, velvety matte gouache texture, serene golden aura. No text in the image.
+
+BEAT 09 | 00:50.50 --> 00:57.50 (7.00s) | File: ep2_b09.png | CHAR_REF: NO
+- Spoken Cue: "దేవతలందరూ దూరం నుంచే భక్తితో నమస్కరించి... ఓ జగన్నాథా! కోటి సూర్యుల తేజస్సు గలవాడా! గరుడ వాహనా! మా కష్టం చెప్పుకోవడానికి వచ్చాము!"
+- Motion & FX:  PULL_OUT (1.07->1.00) | Overlay: STAR_TWINKLE | Cut: HARD_CUT | SFX: none
+- Image Prompt:
+  Minimalist lineless digital gouache illustration in Style 08. Lord Brahma and the Devas bow deeply with folded hands in reverent devotion on a soft cloud bank bathed in warm golden light radiating from the right. Purely lineless painting, zero black outlines, velvety matte gouache texture. No text in the image.
+
+BEAT 10 | 00:57.50 --> 01:04.00 (6.50s) | File: ep2_b10.png | CHAR_REF: NO
+- Spoken Cue: "స్వామీ! బ్రహ్మదేవుడి వరం పొందిన ఆ పది తలల రావణాసురుడు గర్వంతో ముల్లోకాలను జయించేశాడు!"
+- Motion & FX:  PUSH_IN (1.00->1.07) | Overlay: EMBERS_UP | Cut: DISSOLVE_350MS | SFX: tense_timpani
+- Image Prompt:
+  Minimalist lineless digital gouache illustration in Style 08. A stylized ten-headed demon king (Ravana) in dark-crimson armor and golden crowns standing boastfully with crossed arms on a rocky cliff stage against a moody twilight sky. Purely lineless painting, zero black outlines, velvety matte gouache texture. No text in the image.
+
+BEAT 11 | 01:04.00 --> 01:09.00 (5.00s) | File: ep2_b11.png | CHAR_REF: NO
+- Spoken Cue: "వాడి భయంతో స్వర్గంలో ఇంద్రుడికి నిద్ర లేదు, అగ్నిదేవుడికి ఆకలి లేదు..."
+- Motion & FX:  PAN_RIGHT | Overlay: NONE | Cut: HARD_CUT | SFX: none
+- Image Prompt:
+  Medium close-up lineless digital gouache illustration in Style 08. King Indra in a golden crown sits sleeplessly on a cloud throne looking anxious, while Agni, the god of fire with gentle orange flames around his shoulders, sits beside him looking weary. Purely lineless painting, zero black outlines, velvety matte gouache texture, muted slate-indigo backdrop. No text in the image.
+
+BEAT 12 | 01:09.00 --> 01:14.00 (5.00s) | File: ep2_b12.png | CHAR_REF: NO
+- Spoken Cue: "...యమధర్మరాజు కూడా పక్కకు తప్పుకున్నాడు! సముద్రపు రాజు వరుణుడు, గాలి దేవుడు వాయువు..."
+- Motion & FX:  PAN_LEFT | Overlay: NONE | Cut: HARD_CUT | SFX: wind_rush
+- Image Prompt:
+  Medium close-up lineless digital gouache illustration in Style 08. Varuna, lord of waters holding a pearl noose, and Vayu, god of wind with flowing scarves, look around nervously amidst swirling blue-grey clouds. Purely lineless painting, zero black outlines, velvety matte gouache texture, clean negative space. No text in the image.
+
+BEAT 13 | 01:14.00 --> 01:19.50 (5.50s) | File: ep2_b13.png | CHAR_REF: NO
+- Spoken Cue: "...చివరికి కుబేరుడు కూడా వాడి ముందు నిలబడలేకపోతున్నారు! మమ్మల్ని ఈ రాక్షస బాధ నుండి కాపాడు స్వామీ!"
+- Motion & FX:  PUSH_IN (1.00->1.06) | Overlay: STAR_TWINKLE | Cut: HARD_CUT | SFX: none
+- Image Prompt:
+  Medium close-up lineless digital gouache illustration in Style 08. Kubera, the wealthy treasurer of the gods wearing jeweled ornaments, holds an empty golden treasure chest with a distressed expression as he pleads for help. Purely lineless painting, zero black outlines, velvety matte gouache texture, muted indigo backdrop. No text in the image.
+
+BEAT 14 | 01:19.50 --> 01:26.00 (6.50s) | File: ep2_b14.png | CHAR_REF: NO
+- Spoken Cue: "దేవతల మాటలు వినగానే, సుదర్శన చక్రధారి అయిన విష్ణుమూర్తి చిరునవ్వుతో... దేవతలారా! ఇక మీరు అస్సలు భయపడకండి!"
+- Motion & FX:  PULL_OUT (1.07->1.00) + BEAT_PULSE | Overlay: DUST_MOTES | Cut: DISSOLVE_350MS | SFX: harp_shimmer
+- Image Prompt:
+  Close-up lineless digital gouache portrait in Style 08. Lord Vishnu raises his right hand in a glowing, reassuring Abhaya Mudra ("Fear not") blessing gesture, smiling with calm, radiant compassion while the golden Sudarshana Chakra gleams softly behind his left shoulder. Purely lineless painting, zero black outlines, velvety matte gouache texture, warm golden sky. No text in the image.
+
+BEAT 15 | 01:26.00 --> 01:33.50 (7.50s) | File: ep2_b15.png | CHAR_REF: NO
+- Spoken Cue: "ఆ రావణుడికి మనుషుల చేతిలోనే మరణం ఉంది. కాబట్టి నేను భూమ్మీద అయోధ్యను పాలించే దశరథ మహారాజు ముగ్గురు రాణులకు నాలుగు అంశలుగా, అంటే నలుగురు కొడుకులుగా పుట్టబోతున్నాను!"
+- Motion & FX:  PUSH_IN (1.00->1.07) | Overlay: DUST_MOTES | Cut: HARD_CUT | SFX: divine_chime
+- Image Prompt:
+  Minimalist lineless digital gouache illustration in Style 08. Four glowing golden divine sparks descend gently from soft golden clouds toward the sunlit sandstone domes of Ayodhya's royal palace on a single shallow stage. Purely lineless painting, zero black outlines, velvety matte gouache texture, warm morning palette. No text in the image.
+
+BEAT 16 | 01:33.50 --> 01:40.00 (6.50s) | File: ep2_b16.png | CHAR_REF: NO
+- Spoken Cue: "మీరందరూ నాకు సహాయం చేయడానికి అడవుల్లో బలమైన వానర వీరులుగా పుట్టండి! అని అభయమిచ్చారు."
+- Motion & FX:  PAN_RIGHT | Overlay: PETALS_DRIFT | Cut: HARD_CUT | SFX: forest_birds
+- Image Prompt:
+  Minimalist lineless digital gouache illustration in Style 08. On a sunlit forest rock stage beneath leafy green trees, three noble, heroic golden-furred Vanara warriors stand proudly with joyful, determined smiles ready to serve. Purely lineless painting, zero black outlines, velvety matte gouache texture, clean pastel sky. No text in the image.
+
+BEAT 17 | 01:40.00 --> 01:45.00 (5.00s) | File: ep2_b17.png | CHAR_REF: NO
+- Spoken Cue: "వావ్! ఆ మాట వినగానే దేవతలందరూ ఫుల్ హ్యాపీగా తిరిగి వెళ్లిపోయారు!"
+- Motion & FX:  PULL_OUT (1.06->1.00) | Overlay: STAR_TWINKLE | Cut: HARD_CUT | SFX: chime_sparkle
+- Image Prompt:
+  Minimalist lineless digital gouache illustration in Style 08. Smiling celestial Devas in golden crowns shower fragrant pink and yellow blossoms joyfully as they ascend back into a bright, peaceful dawn sky. Purely lineless painting, zero black outlines, velvety matte gouache texture. No text in the image.
+
+--------------------------------------------------------------------------------
+PART C: AGNI'S GOLDEN BOWL & DIVINE PAYASAM (VERSES 47–57 | BEATS 18–26)
+--------------------------------------------------------------------------------
+
+BEAT 18 | 01:45.00 --> 01:51.00 (6.00s) | File: ep2_b18.png | CHAR_REF: YES
+- Spoken Cue: "ఇక సరిగ్గా అదే సమయంలో భూమ్మీద అయోధ్యలో ఏం జరిగిందో తెలుసా? దశరథ మహారాజు చేసిన పుత్రకామేష్టి యాగం దిగ్విజయంగా పూర్తయింది!"
+- Motion & FX:  PUSH_IN (1.00->1.06) | Overlay: DUST_MOTES | Cut: DISSOLVE_350MS | SFX: page_turn
+- Image Prompt:
+  Close-up lineless digital gouache character portrait in Style 08 (matching watermarked_img_714860416424768992.png). The young Indian girl with dark pigtails and red ribbons leans forward with wide, excited eyes and a bright smile, eager to see what emerges from the Yaga fire. Purely lineless painting, zero black outlines, velvety matte gouache texture, warm peach-gold backdrop. No text in the image.
+
+BEAT 19 | 01:51.00 --> 01:58.50 (7.50s) | File: ep2_b19.png | CHAR_REF: NO
+- Spoken Cue: "వెంటనే ఆ యజ్ఞగుండం నుండి అగ్నిదేవుడు ప్రత్యక్షమై, ఒక మెరిసిపోయే బంగారు పాత్రలో అమృతం లాంటి దివ్య పాయసాన్ని తీసుకువచ్చి..."
+- Motion & FX:  PULL_OUT (1.08->1.00) + BEAT_PULSE | Overlay: EMBERS_UP | Cut: DISSOLVE_350MS | SFX: fire_whoosh_chime
+- Image Prompt:
+  Minimalist lineless digital gouache illustration in Style 08. Rising gracefully from the glowing golden flames of the sacred brick altar, radiant Agni in crimson-and-gold silk robes holds up a gleaming golden platter and bowl filled with luminous divine Payasam. Purely lineless painting, zero black outlines, velvety matte gouache texture, warm sunlit pavilion backdrop. No text in the image.
+
+BEAT 20 | 01:58.50 --> 02:05.00 (6.50s) | File: ep2_b20.png | CHAR_REF: NO
+- Spoken Cue: "మహారాజా! ఇది దేవతలు పంపిన ప్రసాదం. దీనిని నీ ముగ్గురు రాణులకు పంచి ఇవ్వు! అని ఇచ్చి అదృశ్యమయ్యారు!"
+- Motion & FX:  PUSH_IN (1.00->1.07) | Overlay: DUST_MOTES | Cut: HARD_CUT | SFX: none
+- Image Prompt:
+  Medium close-up lineless digital gouache illustration in Style 08. Maharaja Dasharatha in his golden crown bows gratefully with both hands extended, reverently receiving the gleaming golden bowl of divine Payasam from the radiant hands of Agni. Purely lineless painting, zero black outlines, velvety matte gouache texture, warm golden light. No text in the image.
+
+BEAT 21 | 02:05.00 --> 02:11.50 (6.50s) | File: ep2_b21.png | CHAR_REF: NO
+- Spoken Cue: "దశరథ మహారాజు ఎంతో సంతోషంతో ఆ పాయసాన్ని కౌసల్య, కైకేయి, సుమిత్రలకు పంచి ఇచ్చారు."
+- Motion & FX:  PAN_RIGHT | Overlay: PETALS_DRIFT | Cut: DISSOLVE_350MS | SFX: none
+- Image Prompt:
+  Medium close-up lineless digital gouache illustration in Style 08. Inside a sunlit sandstone palace chamber, Maharaja Dasharatha smiles happily as he shares portions of the sacred Payasam in golden cups with his three joyful queens—Kausalya, Kaikeyi, and Sumitra. Purely lineless painting, zero black outlines, velvety matte gouache texture, clean cream wall backdrop. No text in the image.
+
+BEAT 22 | 02:11.50 --> 02:17.50 (6.00s) | File: ep2_b22.png | CHAR_REF: NO
+- Spoken Cue: "అది తిన్న కొద్దికాలానికే ముగ్గురు రాణులు గర్భవతులయ్యారు! వాళ్ల కడుపులో సాక్షాత్తు ముల్లోకాలను ఏలే ఆ మహావిష్ణువే పెరుగుతున్నాడు కదా!"
+- Motion & FX:  BREATHE (1.00->1.04) | Overlay: DUST_MOTES | Cut: HARD_CUT | SFX: harp_shimmer
+- Image Prompt:
+  Medium close-up lineless digital gouache character portrait in Style 08. The three queens of Ayodhya sit together on cushioned palace seats, cradling their hands gently with serene, radiant motherly smiles and a soft golden glow around them. Purely lineless painting, zero black outlines, velvety matte gouache texture, warm coral cheek blush, clean pastel backdrop. No text in the image.
+
+BEAT 23 | 02:17.50 --> 02:24.50 (7.00s) | File: ep2_b23.png | CHAR_REF: NO
+- Spoken Cue: "అందుకే వాళ్ల ముఖాల్లో ఒక కొత్త కాంతి, కళ్లలో ఒక దివ్యమైన తేజస్సు మెరిసిపోయింది. ఇటు అయోధ్యలో రాణుల ముఖాలు కూడా పున్నమి చంద్రుడిలా వెలిగిపోయాయి!"
+- Motion & FX:  PUSH_IN (1.00->1.07) | Overlay: STAR_TWINKLE | Cut: HARD_CUT | SFX: chime_sparkle
+- Image Prompt:
+  Minimalist lineless digital gouache illustration in Style 08. A luminous, pearlescent full moon shines gently beside a carved sandstone palace balcony where white lotus flowers bloom in a stone basin under soft silvery-gold light. Purely lineless painting, zero black outlines, velvety matte gouache texture, 45% clean sky negative space. No text in the image.
+
+BEAT 24 | 02:24.50 --> 02:30.00 (5.50s) | File: ep2_b24.png | CHAR_REF: NO
+- Spoken Cue: "అలా తొమ్మిది నెలలు నిండాయి... ఇక ఆ శుభఘడియ రానే వచ్చింది!"
+- Motion & FX:  PULL_OUT (1.07->1.00) | Overlay: PETALS_DRIFT | Cut: DISSOLVE_350MS | SFX: temple_bell
+- Image Prompt:
+  Minimalist lineless digital gouache illustration in Style 08. The grand royal palace archway of Ayodhya adorned with fresh green mango-leaf torans, marigold garlands, and fluttering saffron flags under a bright, auspicious spring morning sky. Purely lineless painting, zero black outlines, velvety matte gouache texture. No text in the image.
+
+--------------------------------------------------------------------------------
+PART D: BIRTH OF THE FOUR PRINCES & ROYAL CELEBRATION (VERSES 58–59 | BEATS 25–34)
+--------------------------------------------------------------------------------
+
+BEAT 25 | 02:30.00 --> 02:37.50 (7.50s) | File: ep2_b25.png | CHAR_REF: NO
+- Spoken Cue: "చైత్ర మాసం, శుక్ల పక్షం, నవమి తిథి... పునర్వసు నక్షత్రం, కర్కాటక లగ్నంలో, గ్రహాలన్నీ ఎంతో శుభస్థానాల్లో ఉన్న ఆ అద్భుతమైన సమయంలో..."
+- Motion & FX:  PUSH_IN (1.00->1.07) | Overlay: STAR_TWINKLE | Cut: DISSOLVE_350MS | SFX: celestial_chimes
+- Image Prompt:
+  Minimalist lineless digital gouache illustration in Style 08. A serene dawn-blue sky where bright golden stars and a crescent moon align harmoniously above a blooming pink lotus flower on a shallow foreground stage. Purely lineless painting, zero black outlines, velvety matte gouache texture, 50% clean negative space. No text in the image.
+
+BEAT 26 | 02:37.50 --> 02:44.00 (6.50s) | File: ep2_b26.png | CHAR_REF: NO
+- Spoken Cue: "మొదట కౌసల్యాదేవి సాక్షాత్తు ఆ శ్రీరామచంద్రుడికి జన్మనిచ్చింది!"
+- Motion & FX:  PUSH_IN (1.00->1.08) + BEAT_PULSE | Overlay: PETALS_DRIFT | Cut: DISSOLVE_350MS | SFX: divine_flute_swell
+- Image Prompt:
+  Close-up lineless digital gouache character portrait in Style 08. Queen Kausalya in a crimson-and-gold silk saree cradles newborn baby Rama—with adorable rain-cloud blue skin, a tiny lotus smile, and dark curls—wrapped in soft golden silk in a sunlit palace chamber. Purely lineless painting, zero black outlines, velvety matte gouache texture, warm tender glow. No text in the image.
+
+BEAT 27 | 02:44.00 --> 02:48.50 (4.50s) | File: ep2_b27.png | CHAR_REF: NO
+- Spoken Cue: "ఆ తర్వాత కైకేయికి భరతుడు..."
+- Motion & FX:  PAN_RIGHT | Overlay: PETALS_DRIFT | Cut: HARD_CUT | SFX: soft_chime
+- Image Prompt:
+  Close-up lineless digital gouache character portrait in Style 08. Queen Kaikeyi in an emerald-and-gold saree smiles lovingly as she holds newborn baby Bharata wrapped in soft saffron silk beside a carved wooden cradle. Purely lineless painting, zero black outlines, velvety matte gouache texture, warm pastel backdrop. No text in the image.
+
+BEAT 28 | 02:48.50 --> 02:54.00 (5.50s) | File: ep2_b28.png | CHAR_REF: NO
+- Spoken Cue: "...సుమిత్రాదేవికి లక్ష్మణుడు, శత్రుఘ్నుడు జన్మించారు!"
+- Motion & FX:  PAN_LEFT | Overlay: PETALS_DRIFT | Cut: HARD_CUT | SFX: soft_chime
+- Image Prompt:
+  Close-up lineless digital gouache character portrait in Style 08. Queen Sumitra in a warm saffron-and-magenta silk saree beams with double joy as she cradles her twin newborn babies—Lakshmana and Shatrughna—wrapped in soft cream-and-gold blankets. Purely lineless painting, zero black outlines, velvety matte gouache texture, clean sunlit backdrop. No text in the image.
+
+BEAT 29 | 02:54.00 --> 03:00.50 (6.50s) | File: ep2_b29.png | CHAR_REF: NO
+- Spoken Cue: "ఒకేసారి నలుగురు రాజకుమారులు పుట్టడంతో అయోధ్య నగరమంతా ఒక పెద్ద పండుగలా మారిపోయింది!"
+- Motion & FX:  PULL_OUT (1.07->1.00) | Overlay: PETALS_DRIFT | Cut: DISSOLVE_350MS | SFX: festive_drums_soft
+- Image Prompt:
+  Minimalist lineless digital gouache illustration in Style 08. Four carved golden-wood royal baby cradles decorated with jasmine and marigold garlands sit side-by-side on a sunlit palace terrace beneath festive silk banners. Purely lineless painting, zero black outlines, velvety matte gouache texture, joyful warm palette. No text in the image.
+
+BEAT 30 | 03:00.50 --> 03:08.50 (8.00s) | File: ep2_b30.png | CHAR_REF: NO
+- Spoken Cue: "దశరథ మహారాజు ఆనందానికి అవధులే లేవు! ఆయన పేదలకు, పండితులకు బంగారం, రత్నాలు, పట్టుబట్టలు, ఆవులు లెక్కలేనన్ని దానం చేశారు!"
+- Motion & FX:  PAN_RIGHT | Overlay: DUST_MOTES | Cut: HARD_CUT | SFX: coin_clink
+- Image Prompt:
+  Medium close-up lineless digital gouache illustration in Style 08. Overjoyed Maharaja Dasharatha in his golden crown generously gifts gleaming gold coins, folded silk garments, and a garlanded white cow to smiling scholars and villagers in a sunlit courtyard. Purely lineless painting, zero black outlines, velvety matte gouache texture. No text in the image.
+
+BEAT 31 | 03:08.50 --> 03:16.50 (8.00s) | File: ep2_b31.png | CHAR_REF: NO
+- Spoken Cue: "పదకొండవ రోజున నలుగురు చిన్నారులకు ఎంతో వైభవంగా నామకరణం చేసి, పెద్ద ఎత్తున విందులు ఏర్పాటు చేశారు."
+- Motion & FX:  BREATHE (1.00->1.04) | Overlay: PETALS_DRIFT | Cut: DISSOLVE_350MS | SFX: temple_bell
+- Image Prompt:
+  Medium close-up lineless digital gouache illustration in Style 08. White-bearded Guru Vashishta smiles warmly as he blesses the four baby princes held by their proud parents during the auspicious naming ceremony surrounded by brass lamps and flowers. Purely lineless painting, zero black outlines, velvety matte gouache texture, clean cream backdrop. No text in the image.
+
+--------------------------------------------------------------------------------
+PART E: CHILDHOOD ORNAMENTS, ROYAL PLAY & CLIFFHANGER (VERSES 60–61 | BEATS 32–42)
+--------------------------------------------------------------------------------
+
+BEAT 32 | 03:16.50 --> 03:23.00 (6.50s) | File: ep2_b32.png | CHAR_REF: NO
+- Spoken Cue: "ఇక ఆ నలుగురు బుజ్జి రాకుమారులు రోజుకొక అందంతో పెరుగుతూ ఉంటే చూడటానికి రెండు కళ్లూ సరిపోయేవి కావు!"
+- Motion & FX:  PULL_OUT (1.07->1.00) | Overlay: PETALS_DRIFT | Cut: DISSOLVE_350MS | SFX: playful_flute
+- Image Prompt:
+  Medium close-up lineless digital gouache illustration in Style 08. The four adorable toddler princes—blue-hued little Rama leading Bharata, Lakshmana, and Shatrughna—wear tiny silk dhotis and smile joyfully on a clean sandstone palace terrace. Purely lineless painting, zero black outlines, velvety matte gouache texture, warm sunlit sky. No text in the image.
+
+BEAT 33 | 03:23.00 --> 03:28.50 (5.50s) | File: ep2_b33.png | CHAR_REF: NO
+- Spoken Cue: "వాళ్ల నుదుటన చిన్న చందమామ లాంటి కస్తూరి బొట్టు..."
+- Motion & FX:  PUSH_IN (1.00->1.08) | Overlay: DUST_MOTES | Cut: HARD_CUT | SFX: soft_chime
+- Image Prompt:
+  Close-up lineless digital gouache character portrait in Style 08. Toddler Prince Rama with soft rain-cloud blue skin, dark curls, and big sparkling eyes smiles sweetly, showing a delicate crescent-moon kasturi tilak mark on his forehead. Purely lineless painting, zero black outlines, velvety matte gouache texture, soft warm blush. No text in the image.
+
+BEAT 34 | 03:28.50 --> 03:33.50 (5.00s) | File: ep2_b34.png | CHAR_REF: NO
+- Spoken Cue: "...చేతులకు బంగారు మురుగులు, కెంపుల ఉంగరాలు..."
+- Motion & FX:  PAN_RIGHT | Overlay: DUST_MOTES | Cut: HARD_CUT | SFX: chime_sparkle
+- Image Prompt:
+  Macro close-up lineless digital gouache illustration in Style 08. Adorable chubby toddler hands adorned with finely carved golden bangles (murugulu) and tiny ruby-red gemstone rings reaching playfully for a golden toy rattle. Purely lineless painting, zero black outlines, velvety matte gouache texture, clean warm-cream background. No text in the image.
+
+BEAT 35 | 03:33.50 --> 03:39.50 (6.00s) | File: ep2_b35.png | CHAR_REF: NO
+- Spoken Cue: "...నడుముకు రత్నాల మొలత్రాడు, మెడలో పులిగోరు పతకాలు, తెల్లని ముత్యాల హారాలు..."
+- Motion & FX:  PAN_LEFT | Overlay: DUST_MOTES | Cut: HARD_CUT | SFX: none
+- Image Prompt:
+  Close-up lineless digital gouache still-life illustration in Style 08. Royal toddler ornaments arranged on a saffron silk cushion: a golden tiger-claw pendant locket (puligoru), luminous white pearl necklaces, and a jeweled waist belt (molatradu). Purely lineless painting, zero black outlines, velvety matte gouache texture, clean sand backdrop. No text in the image.
+
+BEAT 36 | 03:39.50 --> 03:44.00 (4.50s) | File: ep2_b36.png | CHAR_REF: NO
+- Spoken Cue: "...చెవులకు మాణిక్యపు పోగులు!"
+- Motion & FX:  PUSH_IN (1.00->1.07) | Overlay: DUST_MOTES | Cut: HARD_CUT | SFX: soft_chime
+- Image Prompt:
+  Close-up lineless digital gouache portrait detail in Style 08. Toddler Prince Bharata smiling with chubby cheeks, wearing gleaming crimson-ruby ear studs (manikyapu pogulu) and a tiny pearl strand against a soft peach-cream backdrop. Purely lineless painting, zero black outlines, velvety matte gouache texture. No text in the image.
+
+BEAT 37 | 03:44.00 --> 03:51.50 (7.50s) | File: ep2_b37.png | CHAR_REF: NO
+- Spoken Cue: "వాళ్లు బుడిబుడి అడుగులు వేస్తూ, ముద్దుముద్దు మాటలు మాట్లాడుతూ రాజభవనంలో ఆడుకుంటుంటే... దశరథ మహారాజు, ముగ్గురు తల్లులు చూసి మురిసిపోయేవాళ్లు!"
+- Motion & FX:  PULL_OUT (1.06->1.00) | Overlay: PETALS_DRIFT | Cut: DISSOLVE_350MS | SFX: child_giggle_soft
+- Image Prompt:
+  Medium close-up lineless digital gouache illustration in Style 08. On a clean courtyard floor, the four little princes toddle playfully after a rolling wooden ball while Maharaja Dasharatha and the three queens watch and clap with overflowing parental joy. Purely lineless painting, zero black outlines, velvety matte gouache texture. No text in the image.
+
+BEAT 38 | 03:51.50 --> 03:59.00 (7.50s) | File: ep2_b38.png | CHAR_REF: NO
+- Spoken Cue: "గురువైన వశిష్ఠ మహర్షి వాళ్లకు చిన్నప్పటి నుంచే చదువు, విలువిద్య, సకల శాస్త్రాలు నేర్పించారు."
+- Motion & FX:  PAN_RIGHT | Overlay: DUST_MOTES | Cut: DISSOLVE_350MS | SFX: bow_twang_soft
+- Image Prompt:
+  Medium close-up lineless digital gouache illustration in Style 08. Under a shady garden pavilion, white-bearded Guru Vashishta gently guides young boy Rama as he holds a small practice wooden bow, while his three brothers watch attentively with palm-leaf slates. Purely lineless painting, zero black outlines, velvety matte gouache texture. No text in the image.
+
+BEAT 39 | 03:59.00 --> 04:05.50 (6.50s) | File: ep2_b39.png | CHAR_REF: NO
+- Spoken Cue: "అంతా ఎంతో ప్రశాంతంగా, సంతోషంగా సాగిపోతోంది ఛాంప్స్..."
+- Motion & FX:  BREATHE (1.00->1.03) | Overlay: PETALS_DRIFT | Cut: HARD_CUT | SFX: none
+- Image Prompt:
+  Minimalist lineless digital gouache illustration in Style 08. A tranquil pink lotus pond beside a sunlit sandstone palace balcony in Ayodhya, radiating complete peace and royal harmony under a clear morning sky. Purely lineless painting, zero black outlines, velvety matte gouache texture, 45% negative space. No text in the image.
+
+BEAT 40 | 04:05.50 --> 04:13.50 (8.00s) | File: ep2_b40.png | CHAR_REF: NO
+- Spoken Cue: "కానీ ఒకరోజు అయోధ్య రాజభవన ద్వారం దగ్గరికి ఒక సింహం లాంటి మహాతేజస్సు గల గొప్ప ఋషి అడుగుపెట్టారు! ఆయన రాకతో రామాయణ కథ అసలు మలుపు తిరగబోతోంది!"
+- Motion & FX:  PUSH_IN (1.00->1.08) + BEAT_PULSE | Overlay: DUST_MOTES | Cut: DISSOLVE_350MS | SFX: dramatic_horn_soft
+- Image Prompt:
+  Minimalist lineless digital gouache character illustration in Style 08. Standing majestically at Ayodhya's golden-sandstone palace archway is Sage Vishwamitra—tall, lion-like, radiant with fierce ascetic power, matted topknot, saffron robes, and a wooden staff. Purely lineless painting, zero black outlines, velvety matte gouache texture, dramatic warm sunlit sky. No text in the image.
+
+BEAT 41 | 04:13.50 --> 04:19.00 (5.50s) | File: ep2_b41.png | CHAR_REF: NO
+- Spoken Cue: "అసలు అయోధ్యకు వచ్చిన ఆ పవర్‌ఫుల్ మహర్షి ఎవరు? ఆయన దశరథ మహారాజును ఏం అడగబోతున్నారు?"
+- Motion & FX:  PUSH_IN (1.00->1.07) | Overlay: NONE | Cut: HARD_CUT | SFX: mystery_chime
+- Image Prompt:
+  Close-up lineless digital gouache character portrait in Style 08. Sage Vishwamitra with intense, noble dark eyes, a neatly tied topknot, and glowing golden-brown skin gazes forward with purposeful determination against a clean twilight-amber backdrop. Purely lineless painting, zero black outlines, velvety matte gouache texture. No text in the image.
+
+BEAT 42 | 04:19.00 --> 04:26.00 (7.00s) | File: ep2_b42.png | CHAR_REF: YES
+- Spoken Cue: "అది మనం Episode 3 లో చూద్దాం!"
+- Motion & FX:  PULL_OUT (1.06->1.00) + BEAT_PULSE | Overlay: DUST_MOTES | Cut: DISSOLVE_350MS | SFX: cliffhanger_chime
+- Image Prompt:
+  Medium close-up lineless digital gouache character portrait in Style 08 (matching watermarked_img_714860416424768992.png). The cheerful Indian father and his young daughter (dark pigtails tied in red ribbons, terracotta-saffron wrap) lean forward together with wide, excited eyes and playful, mysterious smiles teasing a big twist for Episode 3. Purely lineless painting, zero black outlines, velvety matte gouache texture, warm peach backdrop. No text in the image.
+
+
+================================================================================
+SECTION 5: MACHINE-READABLE CSV TIMELINE (FOR CANVAS / PLAYWRIGHT / FFMPEG)
+================================================================================
+beat_id,start_sec,end_sec,duration_sec,image_file,use_char_ref,camera_move,zoom_start,zoom_end,pan_x_pct,particle_overlay,transition,sfx_cue,music_mood
+BEAT_01,0.00,6.50,6.50,ep2_b01.png,NO,PULL_OUT,1.08,1.00,0,STAR_TWINKLE,FADE_IN,ocean_waves_soft,celestial_mystery
+BEAT_02,6.50,12.50,6.00,ep2_b02.png,NO,PUSH_IN,1.00,1.07,0,STAR_TWINKLE,DISSOLVE_350MS,tense_strings,celestial_mystery
+BEAT_03,12.50,18.50,6.00,ep2_b03.png,NO,PUSH_IN,1.00,1.08,0,EMBERS_UP,HARD_CUT,deep_drum_boom,celestial_mystery
+BEAT_04,18.50,25.00,6.50,ep2_b04.png,YES,PULL_OUT,1.07,1.00,0,PETALS_DRIFT,DISSOLVE_350MS,upbeat_strum,joyful_adventure
+BEAT_05,25.00,31.50,6.50,ep2_b05.png,NO,BREATHE,1.00,1.04,0,EMBERS_UP,DISSOLVE_350MS,fire_crackle,sacred_yaga
+BEAT_06,31.50,38.50,7.00,ep2_b06.png,NO,PAN_RIGHT,1.04,1.04,6,STAR_TWINKLE,DISSOLVE_350MS,harp_shimmer,divine_vaikuntha
+BEAT_07,38.50,44.00,5.50,ep2_b07.png,NO,PAN_LEFT,1.04,1.04,-6,STAR_TWINKLE,HARD_CUT,ocean_waves_soft,divine_vaikuntha
+BEAT_08,44.00,50.50,6.50,ep2_b08.png,NO,PUSH_IN,1.00,1.08,0,DUST_MOTES,HARD_CUT,divine_chime,divine_vaikuntha
+BEAT_09,50.50,57.50,7.00,ep2_b09.png,NO,PULL_OUT,1.07,1.00,0,STAR_TWINKLE,HARD_CUT,none,divine_vaikuntha
+BEAT_10,57.50,64.00,6.50,ep2_b10.png,NO,PUSH_IN,1.00,1.07,0,EMBERS_UP,DISSOLVE_350MS,tense_timpani,dark_tension
+BEAT_11,64.00,69.00,5.00,ep2_b11.png,NO,PAN_RIGHT,1.04,1.04,6,NONE,HARD_CUT,none,dark_tension
+BEAT_12,69.00,74.00,5.00,ep2_b12.png,NO,PAN_LEFT,1.04,1.04,-6,NONE,HARD_CUT,wind_rush,dark_tension
+BEAT_13,74.00,79.50,5.50,ep2_b13.png,NO,PUSH_IN,1.00,1.06,0,STAR_TWINKLE,HARD_CUT,none,dark_tension
+BEAT_14,79.50,86.00,6.50,ep2_b14.png,NO,PULL_OUT,1.07,1.00,0,DUST_MOTES,DISSOLVE_350MS,harp_shimmer,uplifting_hope
+BEAT_15,86.00,93.50,7.50,ep2_b15.png,NO,PUSH_IN,1.00,1.07,0,DUST_MOTES,HARD_CUT,divine_chime,uplifting_hope
+BEAT_16,93.50,100.00,6.50,ep2_b16.png,NO,PAN_RIGHT,1.04,1.04,6,PETALS_DRIFT,HARD_CUT,forest_birds,uplifting_hope
+BEAT_17,100.00,105.00,5.00,ep2_b17.png,NO,PULL_OUT,1.06,1.00,0,STAR_TWINKLE,HARD_CUT,chime_sparkle,uplifting_hope
+BEAT_18,105.00,111.00,6.00,ep2_b18.png,YES,PUSH_IN,1.00,1.06,0,DUST_MOTES,DISSOLVE_350MS,page_turn,sacred_yaga
+BEAT_19,111.00,118.50,7.50,ep2_b19.png,NO,PULL_OUT,1.08,1.00,0,EMBERS_UP,DISSOLVE_350MS,fire_whoosh_chime,sacred_yaga
+BEAT_20,118.50,125.00,6.50,ep2_b20.png,NO,PUSH_IN,1.00,1.07,0,DUST_MOTES,HARD_CUT,none,sacred_yaga
+BEAT_21,125.00,131.50,6.50,ep2_b21.png,NO,PAN_RIGHT,1.04,1.04,6,PETALS_DRIFT,DISSOLVE_350MS,none,tender_joy
+BEAT_22,131.50,137.50,6.00,ep2_b22.png,NO,BREATHE,1.00,1.04,0,DUST_MOTES,HARD_CUT,harp_shimmer,tender_joy
+BEAT_23,137.50,144.50,7.00,ep2_b23.png,NO,PUSH_IN,1.00,1.07,0,STAR_TWINKLE,HARD_CUT,chime_sparkle,tender_joy
+BEAT_24,144.50,150.00,5.50,ep2_b24.png,NO,PULL_OUT,1.07,1.00,0,PETALS_DRIFT,DISSOLVE_350MS,temple_bell,grand_celebration
+BEAT_25,150.00,157.50,7.50,ep2_b25.png,NO,PUSH_IN,1.00,1.07,0,STAR_TWINKLE,DISSOLVE_350MS,celestial_chimes,grand_celebration
+BEAT_26,157.50,164.00,6.50,ep2_b26.png,NO,PUSH_IN,1.00,1.08,0,PETALS_DRIFT,DISSOLVE_350MS,divine_flute_swell,grand_celebration
+BEAT_27,164.00,168.50,4.50,ep2_b27.png,NO,PAN_RIGHT,1.04,1.04,6,PETALS_DRIFT,HARD_CUT,soft_chime,grand_celebration
+BEAT_28,168.50,174.00,5.50,ep2_b28.png,NO,PAN_LEFT,1.04,1.04,-6,PETALS_DRIFT,HARD_CUT,soft_chime,grand_celebration
+BEAT_29,174.00,180.50,6.50,ep2_b29.png,NO,PULL_OUT,1.07,1.00,0,PETALS_DRIFT,DISSOLVE_350MS,festive_drums_soft,grand_celebration
+BEAT_30,180.50,188.50,8.00,ep2_b30.png,NO,PAN_RIGHT,1.04,1.04,6,DUST_MOTES,HARD_CUT,coin_clink,grand_celebration
+BEAT_31,188.50,196.50,8.00,ep2_b31.png,NO,BREATHE,1.00,1.04,0,PETALS_DRIFT,DISSOLVE_350MS,temple_bell,grand_celebration
+BEAT_32,196.50,203.00,6.50,ep2_b32.png,NO,PULL_OUT,1.07,1.00,0,PETALS_DRIFT,DISSOLVE_350MS,playful_flute,childhood_play
+BEAT_33,203.00,208.50,5.50,ep2_b33.png,NO,PUSH_IN,1.00,1.08,0,DUST_MOTES,HARD_CUT,soft_chime,childhood_play
+BEAT_34,208.50,213.50,5.00,ep2_b34.png,NO,PAN_RIGHT,1.04,1.04,6,DUST_MOTES,HARD_CUT,chime_sparkle,childhood_play
+BEAT_35,213.50,219.50,6.00,ep2_b35.png,NO,PAN_LEFT,1.04,1.04,-6,DUST_MOTES,HARD_CUT,none,childhood_play
+BEAT_36,219.50,224.00,4.50,ep2_b36.png,NO,PUSH_IN,1.00,1.07,0,DUST_MOTES,HARD_CUT,soft_chime,childhood_play
+BEAT_37,224.00,231.50,7.50,ep2_b37.png,NO,PULL_OUT,1.06,1.00,0,PETALS_DRIFT,DISSOLVE_350MS,child_giggle_soft,childhood_play
+BEAT_38,231.50,239.00,7.50,ep2_b38.png,NO,PAN_RIGHT,1.04,1.04,6,DUST_MOTES,DISSOLVE_350MS,bow_twang_soft,childhood_play
+BEAT_39,239.00,245.50,6.50,ep2_b39.png,NO,BREATHE,1.00,1.03,0,PETALS_DRIFT,HARD_CUT,none,peaceful_garden
+BEAT_40,245.50,253.50,8.00,ep2_b40.png,NO,PUSH_IN,1.00,1.08,0,DUST_MOTES,DISSOLVE_350MS,dramatic_horn_soft,cliffhanger_suspense
+BEAT_41,253.50,259.00,5.50,ep2_b41.png,NO,PUSH_IN,1.00,1.07,0,NONE,HARD_CUT,mystery_chime,cliffhanger_suspense
+BEAT_42,259.00,266.00,7.00,ep2_b42.png,YES,PULL_OUT,1.06,1.00,0,DUST_MOTES,DISSOLVE_350MS,cliffhanger_chime,cliffhanger_outro
