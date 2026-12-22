@@ -1,0 +1,1532 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ramayana for Kids — StoryPulse Stage</title>
+  <meta name="description" content="Interactive 60fps HTML5 Canvas 2D storybook stage and episode previewer for Achcha Telugu Ramayanamu (eeZstories)." />
+  <meta property="og:title" content="Ramayana for Kids — StoryPulse Stage" />
+  <meta property="og:description" content="Interactive 60fps HTML5 Canvas 2D storybook stage and episode previewer for Achcha Telugu Ramayanamu (eeZstories)." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Manrope:wght@400;500;600;700&family=Noto+Sans+Telugu:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #0d0e11;
+      --surface: #121418;
+      --surface-2: #191c24;
+      --surface-hover: #212530;
+      --border: rgba(255, 245, 224, 0.1);
+      --border-gold: rgba(245, 194, 88, 0.36);
+      --text: #f5efe4;
+      --muted: #b0a99d;
+      --dim: #8a847a;
+      --gold: #f5c258;
+      --gold-hover: #ffd373;
+      --green: #36be7e;
+      --amber: #e8a848;
+      --crimson: #e05a47;
+      --font-display: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+      --font-body: "Manrope", "Noto Sans Telugu", "Nirmala UI", system-ui, -apple-system, sans-serif;
+      --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+      --topbar-h: 56px;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    html, body {
+      width: 100%;
+      height: 100%;
+      background: var(--bg);
+      color: var(--text);
+      font-family: var(--font-body);
+      font-size: 14px;
+      line-height: 1.5;
+      letter-spacing: 0.005em;
+      overflow: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    button, input, a {
+      font-family: inherit;
+      color: inherit;
+    }
+
+    button:focus-visible,
+    input:focus-visible,
+    a:focus-visible {
+      outline: 2px solid var(--gold);
+      outline-offset: 2px;
+    }
+
+    .sr-only {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      white-space: nowrap;
+      border: 0;
+    }
+
+    .mono {
+      font-family: var(--font-mono);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .app {
+      display: grid;
+      grid-template-rows: var(--topbar-h) 1fr;
+      height: 100vh;
+      width: 100vw;
+      overflow: hidden;
+    }
+
+    /* Top Bar Contract: exactly 3 zones (wordmark | nav links | 1 primary CTA) */
+    .topbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 32px;
+      padding: 0 24px;
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+      min-width: 0;
+    }
+
+    .brand-mark {
+      font-family: var(--font-display);
+      font-size: 18px;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      color: var(--text);
+      text-decoration: none;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+
+    .top-nav {
+      display: flex;
+      align-items: center;
+      gap: 28px;
+      min-width: 0;
+    }
+
+    .nav-link {
+      background: transparent;
+      border: none;
+      border-bottom: 2px solid transparent;
+      padding: 16px 2px 14px;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--muted);
+      cursor: pointer;
+      white-space: nowrap;
+      flex-shrink: 0;
+      transition: color 0.15s ease, border-color 0.15s ease;
+    }
+
+    .nav-link:hover { color: var(--text); }
+    .nav-link.active {
+      color: var(--gold);
+      border-bottom-color: var(--gold);
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      background: var(--surface-2);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 7px 14px;
+      min-height: 36px;
+      font-size: 12px;
+      font-weight: 600;
+      text-decoration: none;
+      cursor: pointer;
+      white-space: nowrap;
+      flex-shrink: 0;
+      transition: border-color 0.15s ease, background-color 0.15s ease, color 0.15s ease, transform 0.12s ease;
+    }
+
+    .btn:hover:not(:disabled) {
+      border-color: var(--border-gold);
+      background: var(--surface-hover);
+    }
+    .btn:active:not(:disabled) { transform: translateY(1px); }
+    .btn:disabled { opacity: 0.42; cursor: not-allowed; }
+
+    .btn.active {
+      background: rgba(245, 194, 88, 0.14);
+      border-color: var(--gold);
+      color: var(--gold);
+    }
+
+    .btn-primary {
+      background: var(--gold);
+      color: #121418;
+      border-color: var(--gold);
+      padding: 8px 18px;
+    }
+    .btn-primary:hover:not(:disabled) {
+      background: var(--gold-hover);
+      border-color: var(--gold-hover);
+      color: #121418;
+    }
+
+    .btn-ghost {
+      background: transparent;
+      border-color: transparent;
+      color: var(--muted);
+      padding: 6px 10px;
+    }
+    .btn-ghost:hover:not(:disabled) {
+      background: var(--surface-2);
+      color: var(--text);
+      border-color: transparent;
+    }
+
+    /* Stage Workspace */
+    .workspace {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) 340px;
+      min-height: 0;
+      min-width: 0;
+      overflow: hidden;
+    }
+
+    .stage-column {
+      display: flex;
+      flex-direction: column;
+      min-width: 0;
+      min-height: 0;
+      overflow-y: auto;
+      background: var(--bg);
+    }
+
+    .episode-meta-strip {
+      flex: 0 0 auto;
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 12px 16px;
+      padding: 14px 24px 0;
+      flex-wrap: wrap;
+    }
+
+    .episode-heading {
+      font-family: var(--font-display);
+      font-size: 16px;
+      font-weight: 600;
+      letter-spacing: -0.01em;
+      color: var(--text);
+      text-wrap: balance;
+    }
+
+    .meta-inline {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 12px;
+      color: var(--muted);
+      flex-wrap: wrap;
+    }
+
+    .stage-wrap {
+      flex: 0 0 auto;
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 14px 24px 16px;
+      width: 100%;
+    }
+
+    .stage-frame {
+      position: relative;
+      width: min(100%, 960px, calc((100vh - 230px) * 16 / 9));
+      aspect-ratio: 16 / 9;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      overflow: hidden;
+    }
+
+    #stageCanvas, #segmentVideo {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+    }
+
+    #segmentVideo {
+      display: none;
+      background: #000;
+    }
+
+    .stage-scrim-caption {
+      position: absolute;
+      top: 12px;
+      left: 12px;
+      padding: 5px 10px;
+      background: linear-gradient(180deg, rgba(13, 14, 17, 0.84), rgba(13, 14, 17, 0.66));
+      border-radius: 4px;
+      font-size: 11px;
+      color: var(--text);
+      pointer-events: none;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .stage-scrim-caption .accent-id {
+      font-family: var(--font-mono);
+      font-weight: 600;
+      color: var(--gold);
+    }
+
+    .loading-state {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      background: var(--surface);
+      color: var(--muted);
+      font-size: 13px;
+      z-index: 10;
+    }
+
+    .skeleton-bar {
+      width: 220px;
+      height: 4px;
+      background: var(--surface-2);
+      border-radius: 2px;
+      overflow: hidden;
+    }
+
+    .skeleton-bar-fill {
+      width: 45%;
+      height: 100%;
+      background: var(--gold);
+      animation: slideLoad 1.2s ease-in-out infinite alternate;
+    }
+
+    @keyframes slideLoad {
+      from { transform: translateX(-20%); opacity: 0.65; }
+      to { transform: translateX(130%); opacity: 1; }
+    }
+
+    /* Controls Bar */
+    .controls {
+      flex: 0 0 auto;
+      background: var(--surface);
+      border-top: 1px solid var(--border);
+      padding: 12px 24px 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .scrubber-row {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .scrubber-wrap {
+      position: relative;
+      flex: 1;
+      display: flex;
+      align-items: center;
+      min-height: 24px;
+    }
+
+    #scrubber {
+      width: 100%;
+      accent-color: var(--gold);
+      cursor: pointer;
+    }
+
+    .marker {
+      position: absolute;
+      top: 50%;
+      width: 3px;
+      height: 14px;
+      transform: translate(-50%, -50%);
+      background: var(--gold);
+      pointer-events: none;
+      border-radius: 1px;
+    }
+
+    .time-label {
+      font-family: var(--font-mono);
+      font-variant-numeric: tabular-nums;
+      font-size: 12px;
+      color: var(--muted);
+      min-width: 102px;
+      text-align: right;
+    }
+
+    .transport-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .transport-group {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .cue-preview {
+      font-size: 12px;
+      color: var(--muted);
+      max-width: 420px;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+
+    /* Collapsible Beat Inspector */
+    .inspector {
+      flex: 0 0 auto;
+      border-top: 1px solid var(--border);
+      background: var(--surface);
+      padding: 16px 24px 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .inspector.collapsed { display: none; }
+
+    .inspector-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+      gap: 20px;
+    }
+
+    .inspector-block h3 {
+      font-family: var(--font-display);
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--muted);
+      margin-bottom: 6px;
+    }
+
+    .inspector-text {
+      font-size: 13px;
+      line-height: 1.6;
+      color: var(--text);
+      max-width: 72ch;
+    }
+
+    .inspector-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-top: 10px;
+    }
+
+    .inline-feedback {
+      font-size: 12px;
+      color: var(--green);
+      min-height: 18px;
+    }
+
+    .qc-callout {
+      padding: 12px 14px;
+      background: var(--surface-2);
+      border: 1px solid rgba(232, 168, 72, 0.4);
+      border-radius: 6px;
+      font-size: 12px;
+      color: var(--text);
+    }
+
+    .qc-callout strong {
+      color: var(--amber);
+    }
+
+    .choreo-row {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+      gap: 12px;
+      padding-top: 12px;
+      border-top: 1px solid var(--border);
+    }
+
+    .choreo-cell {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+
+    .choreo-label {
+      font-size: 11px;
+      color: var(--dim);
+    }
+
+    .choreo-val {
+      font-family: var(--font-mono);
+      font-variant-numeric: tabular-nums;
+      font-size: 12px;
+      color: var(--text);
+    }
+
+    /* Timeline Sidebar */
+    .sidebar {
+      background: var(--surface);
+      border-left: 1px solid var(--border);
+      display: grid;
+      grid-template-rows: auto 1fr;
+      min-height: 0;
+      min-width: 0;
+    }
+
+    .sidebar-header {
+      padding: 16px;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .sidebar-title-row {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .sidebar-title {
+      font-family: var(--font-display);
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--text);
+    }
+
+    .sidebar-count {
+      font-family: var(--font-mono);
+      font-variant-numeric: tabular-nums;
+      font-size: 11px;
+      color: var(--muted);
+    }
+
+    .search-input {
+      width: 100%;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 8px 10px;
+      min-height: 36px;
+      font-size: 12px;
+      color: var(--text);
+    }
+
+    .search-input::placeholder { color: var(--dim); }
+    .search-input:focus { border-color: var(--gold); outline: none; }
+
+    .segmented {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 2px;
+      padding: 3px;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+    }
+
+    .seg-btn {
+      background: transparent;
+      border: none;
+      border-radius: 4px;
+      padding: 6px 4px;
+      font-size: 11px;
+      font-weight: 600;
+      color: var(--muted);
+      cursor: pointer;
+      white-space: nowrap;
+      transition: background-color 0.15s ease, color 0.15s ease;
+    }
+
+    .seg-btn:hover { color: var(--text); }
+    .seg-btn.active {
+      background: var(--surface-2);
+      color: var(--gold);
+    }
+
+    .timeline-list {
+      overflow-y: auto;
+      padding: 8px 12px 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .beat-item {
+      text-align: left;
+      width: 100%;
+      background: transparent;
+      border: 1px solid transparent;
+      border-bottom: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 10px;
+      color: var(--text);
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      transition: background-color 0.12s ease, border-color 0.12s ease;
+    }
+
+    .beat-item:hover {
+      background: var(--surface-2);
+    }
+
+    .beat-item.active {
+      background: rgba(245, 194, 88, 0.1);
+      border-color: var(--border-gold);
+    }
+
+    .beat-item.card-item {
+      background: rgba(245, 194, 88, 0.04);
+    }
+
+    .beat-item-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      font-size: 12px;
+      font-weight: 600;
+    }
+
+    .beat-id-text {
+      font-family: var(--font-mono);
+      font-variant-numeric: tabular-nums;
+      color: var(--text);
+    }
+
+    .beat-item.active .beat-id-text { color: var(--gold); }
+
+    .beat-time {
+      font-family: var(--font-mono);
+      font-variant-numeric: tabular-nums;
+      font-size: 11px;
+      font-weight: 400;
+      color: var(--muted);
+    }
+
+    .beat-cue {
+      font-size: 12px;
+      color: rgba(245, 239, 228, 0.84);
+      line-height: 1.4;
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+
+    .beat-meta {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 11px;
+      color: var(--muted);
+      flex-wrap: wrap;
+    }
+
+    .state-cached { color: var(--green); font-weight: 600; }
+    .state-pending { color: var(--muted); }
+    .state-warn { color: var(--amber); font-weight: 600; }
+    .state-error { color: var(--crimson); font-weight: 600; }
+
+    .empty-state {
+      padding: 28px 16px;
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 10px;
+      color: var(--muted);
+      font-size: 12px;
+    }
+
+    /* Full-Width Secondary Views (QC & Credits) */
+    .panel-view {
+      display: none;
+      overflow-y: auto;
+      padding: 28px 24px 48px;
+      background: var(--bg);
+      min-height: 0;
+    }
+
+    .panel-view.open { display: block; }
+
+    .panel-inner {
+      max-width: 1160px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+    }
+
+    .section-head {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 16px;
+      padding-bottom: 12px;
+      border-bottom: 1px solid var(--border);
+      flex-wrap: wrap;
+    }
+
+    .section-head h1,
+    .section-head h2 {
+      font-family: var(--font-display);
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      color: var(--text);
+      text-wrap: balance;
+    }
+
+    .section-head h1 { font-size: 24px; }
+    .section-head h2 { font-size: 16px; }
+
+    .section-sub {
+      font-size: 13px;
+      color: var(--muted);
+      margin-top: 4px;
+      max-width: 72ch;
+    }
+
+    .kpi-strip {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+      gap: 16px;
+    }
+
+    .kpi-cell {
+      padding: 16px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+    }
+
+    .kpi-label {
+      font-size: 12px;
+      color: var(--muted);
+    }
+
+    .kpi-value {
+      font-family: var(--font-mono);
+      font-variant-numeric: tabular-nums;
+      font-size: 22px;
+      font-weight: 600;
+      color: var(--text);
+      margin-top: 6px;
+    }
+
+    .kpi-note {
+      font-size: 11px;
+      color: var(--dim);
+      margin-top: 4px;
+    }
+
+    .notice-box {
+      padding: 16px 18px;
+      background: var(--surface);
+      border: 1px solid rgba(232, 168, 72, 0.42);
+      border-radius: 6px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .notice-title {
+      font-family: var(--font-display);
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--amber);
+    }
+
+    .notice-body {
+      font-size: 13px;
+      color: var(--text);
+      line-height: 1.65;
+      max-width: 78ch;
+    }
+
+    .notice-body code {
+      font-family: var(--font-mono);
+      font-size: 11.5px;
+      padding: 1px 5px;
+      border-radius: 4px;
+      background: var(--surface-2);
+      color: var(--text);
+    }
+
+    .missing-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(116px, 1fr));
+      gap: 8px;
+    }
+
+    .missing-btn {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 9px 10px;
+      font-family: var(--font-mono);
+      font-variant-numeric: tabular-nums;
+      font-size: 12px;
+      color: var(--text);
+      cursor: pointer;
+      text-align: center;
+      transition: border-color 0.15s ease, color 0.15s ease, background-color 0.15s ease;
+    }
+
+    .missing-btn:hover {
+      border-color: var(--gold);
+      color: var(--gold);
+      background: var(--surface-2);
+    }
+
+    .cmd-block {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 14px 16px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    .cmd-block code {
+      font-family: var(--font-mono);
+      font-size: 12px;
+      color: var(--text);
+      word-break: break-all;
+      flex: 1;
+      min-width: 240px;
+    }
+
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+      gap: 16px;
+    }
+
+    .gallery-btn {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      overflow: hidden;
+      padding: 0;
+      text-align: left;
+      cursor: pointer;
+      transition: border-color 0.15s ease, transform 0.15s ease;
+    }
+
+    .gallery-btn:hover {
+      border-color: var(--gold);
+      transform: translateY(-2px);
+    }
+
+    .gallery-btn img {
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      object-fit: cover;
+      display: block;
+      background: var(--surface-2);
+    }
+
+    .gallery-caption {
+      padding: 10px 12px;
+      font-family: var(--font-mono);
+      font-size: 11px;
+      color: var(--muted);
+      word-break: break-all;
+    }
+
+    .doc-block {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 18px 20px;
+      font-family: var(--font-body);
+      font-size: 13px;
+      line-height: 1.65;
+      color: var(--text);
+      white-space: pre-wrap;
+      overflow-x: auto;
+    }
+
+    .srt-list {
+      display: flex;
+      flex-direction: column;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      background: var(--surface);
+      overflow: hidden;
+    }
+
+    .srt-row {
+      display: grid;
+      grid-template-columns: 150px minmax(0, 1fr) auto;
+      gap: 16px;
+      align-items: center;
+      padding: 12px 16px;
+      border-bottom: 1px solid var(--border);
+      background: transparent;
+      border-left: none;
+      border-right: none;
+      border-top: none;
+      width: 100%;
+      text-align: left;
+      cursor: pointer;
+      transition: background-color 0.12s ease;
+    }
+
+    .srt-row:last-child { border-bottom: none; }
+    .srt-row:hover { background: var(--surface-2); }
+
+    .srt-ts {
+      font-family: var(--font-mono);
+      font-variant-numeric: tabular-nums;
+      font-size: 11px;
+      color: var(--muted);
+    }
+
+    .srt-text {
+      font-size: 13px;
+      color: var(--text);
+    }
+
+    .srt-jump {
+      font-size: 11px;
+      font-weight: 600;
+      color: var(--gold);
+      white-space: nowrap;
+    }
+
+    /* Accessible Fullscreen Lightbox Dialog */
+    dialog.lightbox {
+      width: min(94vw, 1240px);
+      max-height: 92vh;
+      margin: auto;
+      padding: 0;
+      background: var(--surface);
+      border: 1px solid var(--border-gold);
+      border-radius: 8px;
+      color: var(--text);
+      overflow: hidden;
+    }
+
+    dialog.lightbox::backdrop {
+      background: rgba(5, 6, 8, 0.88);
+    }
+
+    .lightbox-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 12px 16px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .lightbox-title {
+      font-family: var(--font-mono);
+      font-size: 12px;
+      color: var(--text);
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+
+    .lightbox-body {
+      padding: 16px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: #08090c;
+    }
+
+    .lightbox-body img {
+      max-width: 100%;
+      max-height: 76vh;
+      object-fit: contain;
+      display: block;
+    }
+
+    /* Audio Mix Lab */
+    .mix-hero-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .mix-console {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .mix-source-bar {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 4px;
+      padding: 4px;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+    }
+
+    .mix-source-btn {
+      background: transparent;
+      border: none;
+      border-radius: 4px;
+      padding: 8px 10px;
+      min-height: 36px;
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--muted);
+      cursor: pointer;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      transition: background-color 0.15s ease, color 0.15s ease;
+    }
+
+    .mix-source-btn:hover { color: var(--text); }
+    .mix-source-btn.active {
+      background: var(--surface-2);
+      color: var(--gold);
+    }
+
+    .waveform-wrap {
+      position: relative;
+      width: 100%;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 10px 12px;
+      cursor: pointer;
+    }
+
+    .waveform-canvas {
+      display: block;
+      width: 100%;
+      height: 148px;
+      touch-action: none;
+    }
+
+    .waveform-legend {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px 16px;
+      font-size: 11px;
+      color: var(--dim);
+      margin-top: 8px;
+      flex-wrap: wrap;
+    }
+
+    .mix-transport-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .mix-controls-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 20px;
+      padding: 20px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+    }
+
+    .slider-field {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .slider-label-row {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 12px;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--text);
+    }
+
+    .slider-val {
+      font-family: var(--font-mono);
+      font-variant-numeric: tabular-nums;
+      color: var(--gold);
+      font-size: 13px;
+    }
+
+    .mix-range {
+      width: 100%;
+      accent-color: var(--gold);
+      cursor: pointer;
+      min-height: 24px;
+    }
+
+    .slider-hint {
+      font-size: 12px;
+      color: var(--muted);
+    }
+
+    .mix-controls-footer {
+      grid-column: 1 / -1;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding-top: 14px;
+      border-top: 1px solid var(--border);
+      flex-wrap: wrap;
+    }
+
+    .mix-video-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      overflow: hidden;
+    }
+
+    .mix-video-card video {
+      display: block;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      background: #08090c;
+      max-height: 480px;
+    }
+
+    .play-label-short { display: none; }
+
+    @media (max-width: 960px) {
+      .topbar { padding: 0 10px; gap: 8px; }
+      .brand-mark { font-size: 14px; }
+      .top-nav { gap: 10px; }
+      .nav-link { font-size: 11px; padding: 16px 0 14px; }
+      .btn-primary { padding: 7px 10px; font-size: 12px; min-height: 36px; }
+      .play-label-full { display: none; }
+      .play-label-short { display: inline; }
+      .mix-source-bar { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .mix-controls-grid { grid-template-columns: 1fr; padding: 16px; }
+      .mix-console { padding: 14px; }
+      .waveform-canvas { height: 120px; }
+      .panel-view { padding: 20px 14px 40px; }
+      .workspace {
+        grid-template-columns: 1fr;
+        grid-template-rows: minmax(0, 1fr) 230px;
+      }
+      .stage-wrap { padding: 10px 12px 12px; }
+      .stage-frame { width: 100%; }
+      .episode-meta-strip { padding: 10px 12px 0; }
+      .episode-heading { font-size: 14px; }
+      .controls { padding: 10px 12px 12px; }
+      .inspector { padding: 12px; }
+      .inspector-grid { grid-template-columns: 1fr; }
+      .sidebar {
+        border-left: none;
+        border-top: 1px solid var(--border);
+      }
+      .cue-preview { display: none; }
+      .btn { min-height: 38px; padding: 6px 10px; }
+      .srt-row { grid-template-columns: 1fr auto; }
+      .srt-ts { grid-column: 1 / -1; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+      }
+    }
+  </style>
+</head>
+<body data-active-id="BEAT_01" data-playback-mode="canvas" data-playing="false">
+  <div class="app">
+    <header class="topbar">
+      <a href="#stage" class="brand-mark" id="brandLink">eeZstories</a>
+
+      <nav class="top-nav" aria-label="Primary navigation">
+        <button type="button" class="nav-link active" data-tab="stage" aria-current="page">Stage</button>
+        <button type="button" class="nav-link" data-tab="mix">Audio Mix</button>
+        <button type="button" class="nav-link" data-tab="qc">Timeline QC</button>
+        <button type="button" class="nav-link" data-tab="credits">Credits</button>
+      </nav>
+
+      <button type="button" class="btn btn-primary" id="topPlayBtn" aria-label="Play Episode">
+        <span class="play-label-full">Play Episode</span>
+        <span class="play-label-short">Play</span>
+      </button>
+    </header>
+
+    <main class="workspace" id="stageWorkspace">
+      <section class="stage-column" aria-label="Storybook screening room">
+        <div class="episode-meta-strip">
+          <h1 class="episode-heading" id="episodeHeading">Bala Kanda · Episode 01</h1>
+          <div class="meta-inline" id="episodeMetaInline">
+            <span>Loading episode manifest...</span>
+          </div>
+        </div>
+
+        <div class="stage-wrap">
+          <div class="stage-frame">
+            <canvas id="stageCanvas" data-testid="stage-canvas" width="1920" height="1080" aria-label="60fps HTML5 Canvas 2D storybook stage"></canvas>
+            <video id="segmentVideo" controls playsinline aria-label="Cached MP4 segment preview"></video>
+            <div class="stage-scrim-caption" aria-live="polite">
+              <span class="accent-id" id="activeIdBadge">BEAT_01</span>
+              <span aria-hidden="true">·</span>
+              <span id="activeModeLabel">Live Canvas 60fps</span>
+            </div>
+            <div class="loading-state" id="loadingOverlay">
+              <div class="skeleton-bar" aria-hidden="true"><div class="skeleton-bar-fill"></div></div>
+              <span>Preloading 47 Style 08 illustrations and Canvas stage...</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="controls">
+          <div class="scrubber-row">
+            <label for="scrubber" class="sr-only">Episode timeline position</label>
+            <div class="scrubber-wrap" id="scrubberWrap">
+              <input type="range" id="scrubber" min="0" max="327.57" step="0.05" value="0" />
+            </div>
+            <span class="time-label" id="timeLabel">0:00 / 0:00</span>
+          </div>
+
+          <div class="transport-row">
+            <div class="transport-group">
+              <button type="button" class="btn" id="prevBtn">Prev</button>
+              <button type="button" class="btn btn-primary" id="playBtn">Play</button>
+              <button type="button" class="btn" id="nextBtn">Next</button>
+            </div>
+            <span class="cue-preview" id="cuePreview"></span>
+            <div class="transport-group">
+              <button type="button" class="btn" id="ayodhyaVideoBtn" aria-pressed="false">Episode Video</button>
+              <button type="button" class="btn" id="sourceToggleBtn">Watch MP4</button>
+              <button type="button" class="btn" id="captionsBtn" aria-pressed="false">Telugu Captions</button>
+              <button type="button" class="btn active" id="audioBtn" aria-pressed="true" aria-label="Cycle Stage audio track">Audio: Mix</button>
+              <button type="button" class="btn btn-ghost" id="inspectorToggleBtn" aria-expanded="false" aria-controls="beatInspector">Inspector</button>
+            </div>
+          </div>
+        </div>
+
+        <section class="inspector collapsed" id="beatInspector" aria-label="Selected beat details">
+          <div id="inspectorQcCallout" hidden class="qc-callout"></div>
+          <div class="inspector-grid">
+            <div class="inspector-block">
+              <h3 id="inspectorCueHeading">Spoken Telugu Cue</h3>
+              <p class="inspector-text" id="inspectorCueText">—</p>
+            </div>
+            <div class="inspector-block">
+              <h3 id="inspectorPromptHeading">Style 08 Artwork Prompt</h3>
+              <p class="inspector-text" id="inspectorPromptText">—</p>
+              <div class="inspector-actions">
+                <button type="button" class="btn" id="copyPromptBtn">Copy Prompt</button>
+                <span class="inline-feedback" id="promptCopyFeedback" role="status" aria-live="polite"></span>
+              </div>
+            </div>
+          </div>
+          <div class="choreo-row" id="choreoRow"></div>
+        </section>
+      </section>
+
+      <aside class="sidebar" aria-label="Episode timeline navigator">
+        <div class="sidebar-header">
+          <div class="sidebar-title-row">
+            <h2 class="sidebar-title">Timeline</h2>
+            <span class="sidebar-count" id="sidebarCount">49 items</span>
+          </div>
+          <label for="timelineSearch" class="sr-only">Search timeline by beat ID, Telugu cue, mood, or camera move</label>
+          <input
+            type="search"
+            id="timelineSearch"
+            class="search-input"
+            placeholder="Search ID, cue, mood, move..."
+            autocomplete="off"
+          />
+          <div class="segmented" role="group" aria-label="Filter timeline items by MP4 cache status">
+            <button type="button" class="seg-btn active" data-filter="all">All</button>
+            <button type="button" class="seg-btn" data-filter="cached">Cached MP4</button>
+            <button type="button" class="seg-btn" data-filter="missing">Pending MP4</button>
+          </div>
+        </div>
+        <div class="timeline-list" id="timelineList" data-testid="timeline-list"></div>
+      </aside>
+    </main>
+
+    <section class="panel-view" id="audioMixPanel" aria-label="Full Episode 1 narration and Bumba Crossing audio mastering lab">
+      <div class="panel-inner">
+        <div class="section-head">
+          <div>
+            <h1>Episode 1 Audio Mix Lab</h1>
+            <div class="meta-inline" id="mixSubtitle" style="margin-top:6px">
+              <span>Loading mastered audio metrics...</span>
+            </div>
+          </div>
+          <div class="mix-hero-actions">
+            <a class="btn btn-primary" id="downloadMp4Link" href="#" download="ep1_full_bumba_mix.mp4">Download Video (MP4)</a>
+            <a class="btn" id="downloadWavLink" href="#" download="ep1_bumba_master_48k.wav">Download WAV (48 kHz)</a>
+            <a class="btn" id="downloadMp3Link" href="#" download="ep1_bumba_master_320k.mp3">Download MP3 (320 kbps)</a>
+          </div>
+        </div>
+
+        <div class="notice-box" id="mixScopeNote" style="border-color: var(--border); padding: 12px 16px;">
+          <div class="notice-title" style="color: var(--text);">Duration &amp; Loop Scope Note</div>
+          <p class="notice-body" style="color: var(--muted);" id="mixScopeBody">
+            <code>WAV-1.wav</code> (<span class="mono">5:15.6</span>) carries the full Episode 1 Telugu narration (<span class="mono">BEAT_01–BEAT_47</span>), synced to the continuous timeline with the 5s branding card break excluded. Because <strong>Bumba Crossing</strong> (<span class="mono">4:37</span>) is shorter than the narration, it loops seamlessly with a <span class="mono">3.0s</span> crossfade before its trailing silence, plus a <span class="mono">1.0s</span> fade-in, <span class="mono">2.0s</span> tail, and <span class="mono">2.5s</span> fade-out.
+          </p>
+        </div>
+
+        <div class="mix-console">
+          <div class="mix-source-bar" role="group" aria-label="Select audio audition source">
+            <button type="button" class="mix-source-btn active" data-mix-source="master">Mastered Mix (-14 LUFS)</button>
+            <button type="button" class="mix-source-btn" data-mix-source="narration">Narration Only (WAV-1.wav)</button>
+            <button type="button" class="mix-source-btn" data-mix-source="bgm">BGM Only (Bumba Crossing)</button>
+            <button type="button" class="mix-source-btn" data-mix-source="live">Live Preview</button>
+          </div>
+
+          <div class="waveform-wrap" id="waveformWrap">
+            <canvas
+              id="mixWaveformCanvas"
+              class="waveform-canvas"
+              data-testid="mix-waveform-canvas"
+              aria-label="Audio mix waveform scrubber"
+              role="slider"
+              tabindex="0"
+              aria-valuemin="0"
+              aria-valuemax="317.57"
+              aria-valuenow="0"
+            ></canvas>
+            <div class="waveform-legend" id="waveformLegend">
+              <span>Gold bars: played position · Muted bars: upcoming · Dashed line: narration end</span>
+              <span class="mono" id="waveformSizeMeta">—</span>
+            </div>
+          </div>
+
+          <div class="mix-transport-row">
+            <div class="transport-group">
+              <button type="button" class="btn btn-primary" id="mixPlayBtn">Play Mix</button>
+              <button type="button" class="btn" id="mixBackBtn">-5s</button>
+              <button type="button" class="btn" id="mixFwdBtn">+5s</button>
+              <span class="time-label" id="mixTimeLabel" style="text-align:left">0:00 / 5:17</span>
+            </div>
+            <span class="meta-inline" id="mixActiveDesc">FFmpeg two-pass sidechain master</span>
+          </div>
+        </div>
+
+        <div>
+          <div class="section-head">
+            <div>
+              <h2>Video Preview with Mixed Audio (WAV-1 + Bumba Crossing)</h2>
+              <p class="section-sub">1280×720 H.264 video across all 47 Episode 1 Style 08 illustrations (BEAT_01–BEAT_47) timed to the narration cues with mastered AAC stereo audio baked directly into the MP4.</p>
+            </div>
+          </div>
+          <div style="margin-top:16px" class="mix-video-card">
+            <video id="mixPreviewVideo" controls playsinline preload="metadata" poster="/beats/ep1_b01_00m00s-00m02s.png" aria-label="Full Episode 1 video preview with mastered WAV-1 and Bumba Crossing audio"></video>
+          </div>
+        </div>
+
+        <div>
+          <div class="section-head">
+            <div>
+              <h2>Measured Mastering Metrics</h2>
+              <p class="section-sub">Actual levels measured from the exported 48 kHz stereo master using FFmpeg EBU R128 and speech/pause RMS analysis.</p>
+            </div>
+          </div>
+          <div style="margin-top:16px" class="kpi-strip" id="mixKpiStrip"></div>
+        </div>
+
+        <div>
+          <div class="section-head">
+            <div>
+              <h2>Balance &amp; Ducking Controls</h2>
+              <p class="section-sub">Adjust sliders to audition instantly in Live Preview, or re-render new mastered WAV and MP3 exports on the server.</p>
+            </div>
+          </div>
+          <div style="margin-top:16px" class="mix-controls-grid">
+            <div class="slider-field">
+              <div class="slider-label-row">
+                <label for="mixMarginSlider">Music Margin Under Speech</label>
+                <span class="slider-val" id="mixMarginValue">-22.0 dB</span>
+              </div>
+              <input type="range" id="mixMarginSlider" class="mix-range" min="-30" max="-14" step="0.5" value="-22" />
+              <span class="slider-hint">Lower keeps narration clearer for kids; -22.0 dB matches the Episode 1 target.</span>
+            </div>
+
+            <div class="slider-field">
+              <div class="slider-label-row">
+                <label for="mixPauseLiftSlider">Pause Lift (Sidechain Ducking)</label>
+                <span class="slider-val" id="mixPauseLiftValue">+6.0 dB</span>
+              </div>
+              <input type="range" id="mixPauseLiftSlider" class="mix-range" min="0" max="12" step="0.5" value="6" />
+              <span class="slider-hint">Gentle music swell between Father's sentences; set to 0 dB for a flat bed.</span>
+            </div>
+
+            <div class="mix-controls-footer">
+              <div class="transport-group">
+                <button type="button" class="btn btn-primary" id="rerenderMixBtn">Re-render Master</button>
+                <button type="button" class="btn btn-ghost" id="resetMixBtn">Reset Default</button>
+              </div>
+              <span class="inline-feedback" id="mixStatusFeedback" role="status" aria-live="polite"></span>
+            </div>
+          </div>
+        </div>
+
+        <div>
+          <div class="section-head">
+            <div>
+              <h2>YouTube Credits (CC BY 4.0)</h2>
+              <p class="section-sub">Paste these attribution lines into your YouTube, Reels, or Shorts description for Bumba Crossing and If I Had a Chicken.</p>
+            </div>
+            <div class="transport-group">
+              <button type="button" class="btn" id="copyMixCreditBtn">Copy YouTube Credit</button>
+              <span class="inline-feedback" id="mixCreditFeedback" role="status" aria-live="polite"></span>
+            </div>
+          </div>
+          <pre class="doc-block" style="margin-top:16px" id="mixAttributionBlock">Loading credit...</pre>
+        </div>
+      </div>
+    </section>
+
+    <section class="panel-view" id="qcPanel" aria-label="Timeline quality control and handover audit">
+      <div class="panel-inner">
+        <div class="section-head">
+          <div>
+            <h1>Episode 1 Quality Control &amp; Handover Audit</h1>
+            <p class="section-sub" id="qcSubtitle">Live disk verification against RAMAYANA FOR KIDS/ep1 handover metrics.</p>
+          </div>
+        </div>
+
+        <div class="kpi-strip" id="qcKpiStrip"></div>
+
+        <div id="qcDiscrepancyHost"></div>
+
+        <div id="qcNotesHost"></div>
+
+        <div>
+          <div class="section-head">
+            <div>
+              <h2>Missing MP4 Segments</h2>
+              <p class="section-sub" id="missingSubtitle">Select any pending beat or card to inspect it directly on the Canvas stage.</p>
+            </div>
+          </div>
+          <div style="margin-top:16px" class="missing-grid" id="missingSegmentsGrid"></div>
+        </div>
+
+        <div>
+          <div class="section-head">
+            <div>
+              <h2>Local Resume Render Command</h2>
+              <p class="section-sub">Run on your local rendering machine where the full narration WAV and FFmpeg encoder live. Cached segments are skipped automatically.</p>
+            </div>
+          </div>
+          <div style="margin-top:16px" class="cmd-block">
+            <code id="resumeCmdCode">python pipeline/storybook/render_storybook.py render --fps 60 --encoder h264_amf --workers 2 --out "RAMAYANA FOR KIDS/ep1/output/bala_kanda_ep01.mp4"</code>
+            <button type="button" class="btn" id="copyCmdBtn">Copy Command</button>
+            <span class="inline-feedback" id="cmdCopyFeedback" role="status" aria-live="polite"></span>
+          </div>
+        </div>
+
+        <div>
+          <div class="section-head">
+            <div>
+              <h2>Audio Mix Metrics</h2>
+              <p class="section-sub">Measured levels from the completed minimal dynamically-ducked mix before upload.</p>
+            </div>
+          </div>
+          <div style="margin-top:16px" class="kpi-strip" id="audioMetricsGrid"></div>
+        </div>
+
+        <div>
+          <div class="section-head">
+            <div>
+              <h2>Validation Previews</h2>
+              <p class="section-sub">Click any preview frame to inspect at full resolution.</p>
+            </div>
+          </div>
+          <div style="margin-top:16px" class="gallery" id="validationGallery"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="panel-view" id="creditsPanel" aria-label="Attribution credits and Telugu captions">
+      <div class="panel-inner">
+        <div class="section-head">
+          <div>
+            <h1>YouTube Credits &amp; Telugu Captions</h1>
+            <p class="section-sub">Ready-to-paste Creative Commons attribution block and synced SRT subtitle cues.</p>
+          </div>
+          <div class="transport-group">
+            <button type="button" class="btn btn-primary" id="copyAttrBtn">Copy Attribution</button>
+            <span class="inline-feedback" id="attrCopyFeedback" role="status" aria-live="polite"></span>
+          </div>
+        </div>
+
+        <pre class="doc-block" id="attributionBlock">Loading attribution...</pre>
+
+        <div>
+          <div class="section-head">
+            <div>
+              <h2>Synced Telugu Captions (SRT)</h2>
+              <p class="section-sub">Click any caption line to jump directly to its timestamp on the Stage.</p>
+            </div>
+            <div style="min-width:240px">
+              <label for="srtSearch" class="sr-only">Search Telugu captions</label>
+              <input type="search" id="srtSearch" class="search-input" placeholder="Search Telugu captions..." autocomplete="off" />
+            </div>
+          </div>
+          <div style="margin-top:16px" class="srt-list" id="srtList"></div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <dialog class="lightbox" id="lightboxDialog" aria-labelledby="lightboxTitle">
+    <div class="lightbox-head">
+      <span class="lightbox-title" id="lightboxTitle">Preview</span>
+      <button type="button" class="btn" id="lightboxCloseBtn">Close</button>
+    </div>
+    <div class="lightbox-body">
+      <img id="lightboxImg" src="" alt="" />
+    </div>
+  </dialog>
+
+  <script src="/stage/stage.js"></script>
+  <script src="/audioMixLab.js"></script>
+  <script src="/player.js"></script>
+</body>
+</html>
