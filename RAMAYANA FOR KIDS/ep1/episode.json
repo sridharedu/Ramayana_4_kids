@@ -1,0 +1,300 @@
+{
+  "schema_version": "1.0",
+  "series_id": "achcha_telugu_ramayanamu",
+  "arc": "bala_kanda",
+  "episode_id": "bala_kanda_ep01",
+  "title": "The Ultimate Hero Challenge, Ayodhya's Splendor & Dasharatha's Wish",
+  "source_text": "Kuchimanchi Timmakavi's Achcha Telugu Ramayanamu (Verses 1-33)",
+  "language": "te-IN",
+  "art_style_lock": "Style 08 - Lineless Digital Gouache Character & World Art",
+  "spatial_lock": "Finite Single-Layer Stage Composition (Zero Vanishing-Point Sprawl)",
+  "character_refs": [
+    "watermarked_img_714860416424768992.png",
+    "LQTsbgXkaw.jpg"
+  ],
+  "narration": {
+    "source_wav": "assets/audio/narration.wav",
+    "marks_optional": ["assets/audio/narration_marks.json", "assets/audio/narration.srt", "assets/audio/beat_timings.json"],
+    "voice_persona": "Modern, fun, enthusiastic Telugu Father (నాన్న / Dad)",
+    "fallback_edge_voice": "te-IN-MohanNeural"
+  },
+  "video": {
+    "fps": 60,
+    "width": 1920,
+    "height": 1080,
+    "paper_grain_opacity": 0.06,
+    "burn_captions_default": false
+  },
+  "mid_cards": [
+    {
+      "card_id": "HOOK_BRANDING",
+      "type": "youtube_branding",
+      "enabled": true,
+      "after_beat": "BEAT_04",
+      "duration_sec": 5.0,
+      "logo_file": "brand_eezstories_logo.webp",
+      "background_hex": "#121418",
+      "eyebrow": "NAMASTE  ·  WELCOME TO",
+      "headline": "Please Subscribe & Join Our Story Family",
+      "subline": "If you enjoyed this, kindly like, share & subscribe for more timeless epics!",
+      "cta_label": "SUBSCRIBE",
+      "cta_done_label": "SUBSCRIBED",
+      "footer": "ACHCHA TELUGU RAMAYANAMU  ·  BALA KANDA  ·  EPISODE 01",
+      "sfx_cue": "chime_sparkle",
+      "music_mood": "joyful_adventure"
+    }
+  ],
+  "outro_card": {
+    "enabled": true,
+    "duration_sec": 7.0,
+    "logo_file": "brand_eezstories_logo.webp",
+    "background_hex": "#121418",
+    "header": "Thank You for Watching!",
+    "subline": "Namaste  ·  Join the eeZstories family for more Ramayana adventures",
+    "watch_next_label": "WATCH NEXT",
+    "watch_next_title": "Bala Kanda · Episode 02",
+    "watch_next_sub": "Divine Payasam & Birth of Rama",
+    "playlist_label": "FULL SERIES PLAYLIST",
+    "playlist_title": "Ramayana for Kids",
+    "playlist_sub": "Achcha Telugu Ramayanamu",
+    "subscribe_label": "SUBSCRIBE",
+    "tagline": "Please Like  ·  Share  ·  Subscribe  ·  See you in the next story!"
+  },
+  "beats": [
+    {
+      "beat_id": "BEAT_01",
+      "spoken_cue": "ఒక్క నిమిషం ఆగండి! ఈ scene చూడండి...",
+      "prompt": "Close-up lineless digital gouache character portrait in Style 08 (matching LQTsbgXkaw.jpg and watermarked_img_714860416424768992.png). A cheerful modern Indian father in a cream kurta and his young daughter (dark pigtails tied in red ribbons, terracotta-saffron wrap) lean toward the viewer with raised hands and wide, excited eyes as if saying 'Hold on, look at this!'. Purely lineless painting, zero black outlines, velvety matte gouache texture, warm glow on a clean peach-amber backdrop. No text in the image."
+    },
+    {
+      "beat_id": "BEAT_02",
+      "spoken_cue": "ఒకవైపు భూమ్మీద మహా అద్భుతమైన యాగ అగ్ని ఆకాశాన్ని తాకేలా వెలుగుతోంది...",
+      "prompt": "Minimalist lineless digital gouache illustration in Style 08. Straight-on eye-level close-up of a carved brick sacred Yaga fire altar (Homakundam) blazing with tall, luminous golden-orange flames and swirling sparks rising toward a warm twilight sky. Purely lineless painting, zero black outlines, velvety matte gouache grain, 45% clean negative space. No text in the image."
+    },
+    {
+      "beat_id": "BEAT_03",
+      "spoken_cue": "మరోవైపు ఆకాశంలో దేవతలందరూ కంగారుగా పరుగులు తీస్తున్నారు!",
+      "prompt": "Minimalist lineless digital gouache illustration in Style 08. Amidst soft twilight-indigo and gold clouds on a single shallow foreground stage, three celestial Devas in golden crowns and silk robes hurry forward with worried, urgent expressions. Purely lineless painting, zero black outlines, velvety matte gouache texture, calm starry backdrop. No text in the image."
+    },
+    {
+      "beat_id": "BEAT_04",
+      "spoken_cue": "అసలు ఏం జరుగుతోంది? ఒక మహారాజు కోరికకూ, ఆకాశంలో దేవతల కష్టానికీ ఉన్న ఆ secret connection ఏంటి?",
+      "prompt": "Close-up lineless digital gouache character portrait in Style 08 (matching watermarked_img_714860416424768992.png). The young Indian girl with dark pigtails and red ribbons tilts her head in deep, intrigued mystery, resting one finger on her chin with wide curious eyes against a soft twilight-gold backdrop with generous negative space. Purely lineless painting, zero black outlines, velvety matte gouache texture. No text in the image."
+    },
+    {
+      "beat_id": "BEAT_05",
+      "spoken_cue": "హేయ్ ఛాంప్స్! రెడీగా ఉన్నారా? ఈరోజు నాన్న మీ అందరినీ ఒక super exciting fun walk కి తీసుకెళ్లబోతున్నాను!",
+      "prompt": "Medium close-up lineless digital gouache illustration in Style 08 (matching watermarked_img_714860416424768992.png). The cheerful Indian father in a cream kurta and his young daughter (dark pigtails with red ribbons, terracotta-saffron wrap) share an energetic, smiling high-five on a sunlit stone garden path beside a flowering bush. Purely lineless painting, zero black outlines, velvety matte gouache texture, clean morning sky. No text in the image."
+    },
+    {
+      "beat_id": "BEAT_06",
+      "spoken_cue": "అది కూడా మామూలు walk కాదు... మన అద్భుతమైన ఇతిహాసం, రామాయణంలోకి ఒక time-travel adventure!",
+      "prompt": "Close-up lineless digital gouache still-life illustration in Style 08. A bound bundle of ancient golden-brown palm-leaf manuscripts tied with a crimson silk thread resting on a carved wooden stand, radiating a gentle warm golden aura with floating petals. Purely lineless painting, zero black outlines, velvety matte gouache texture, uncluttered warm cream backdrop. No text in the image."
+    },
+    {
+      "beat_id": "BEAT_07",
+      "spoken_cue": "ఒక్కసారి ఆలోచించండి... మనకు movies లో, comics లో ఎంతోమంది superheroes కనిపిస్తారు కదా?",
+      "prompt": "Close-up lineless digital gouache character portrait in Style 08 (matching watermarked_img_714860416424768992.png). The young Indian girl with dark pigtails and red ribbons holds an open colorful picture book, looking up with bright, playful excitement. Purely lineless painting, zero black outlines, velvety matte gouache texture, soft cheek blush, clean pastel-blue backdrop. No text in the image."
+    },
+    {
+      "beat_id": "BEAT_08",
+      "spoken_cue": "కానీ real life లో... ఒకే ఒక్క మనిషిలో అన్ని super qualities ఉండటం సాధ్యమా? చూడటానికి మహా అందంగా ఉండాలి...",
+      "prompt": "Minimalist lineless digital gouache illustration in Style 08. A noble, graceful ancient Indian warrior prince standing tall in calm dignity on a sunlit courtyard stage, holding a golden bow, bathed in serene morning light. Purely lineless painting, zero black outlines, velvety matte gouache texture, 45% clean pastel sky. No text in the image."
+    },
+    {
+      "beat_id": "BEAT_09",
+      "spoken_cue": "ఎప్పుడూ నిజమే మాట్లాడాలి, ఎంత పెద్ద కష్టం వచ్చినా అసలు భయపడకూడదు...",
+      "prompt": "Minimalist lineless digital gouache illustration in Style 08. A noble, calm golden lion standing fearlessly and steadily on a clean sandstone rock, gazing ahead with quiet courage and zero anger. Purely lineless painting, zero black outlines, velvety matte dry-brush texture, isolated against a calm cream-ochre backdrop. No text in the image."
+    },
+    {
+      "beat_id": "BEAT_10",
+      "spoken_cue": "కోపాన్ని పూర్తిగా control లో ఉంచుకోవాలి, అందరికీ help చేయాలి...",
+      "prompt": "Close-up lineless digital gouache illustration in Style 08. Kind, steady hands gently offering a gleaming brass cup filled with cool clear water to a grateful, weary traveler beneath a leafy branch. Purely lineless painting, zero black outlines, velvety matte gouache texture, warm empathetic palette, clean pastel backdrop. No text in the image."
+    },
+    {
+      "beat_id": "BEAT_11",
+      "spoken_cue": "పైగా ఒక చిన్న చీమకు కూడా కష్టం కలగకూడదు అనుకునేంత kindness ఉండాలి!",
+      "prompt": "Macro close-up lineless digital gouache illustration in Style 08. A tiny, cute ant walks safely along a fresh green leaf while a gentle, caring human hand softly shields it from a falling raindrop. Purely lineless painting, zero black outlines, velvety matte chalky gouache texture, soft sunlit green-and-cream backdrop with 50% negative space. No text in the image."
+    },
+    {
+      "beat_id": "BEAT_12",
+      "spoken_cue": "సరిగ్గా ఇదే question ఒకరోజు ఒక పుట్టలోంచి తపస్సు చేసి బయటకు వచ్చిన మహాముని వాల్మీకికి వచ్చింది!",
+      "prompt": "Minimalist lineless digital gouache illustration in Style 08. White-bearded Sage Valmiki in a simple saffron robe sits calmly beside a tall, sculpted golden-brown forest anthill (Valmikam), holding a palm leaf with a thoughtful, questioning expression. Purely lineless painting, zero black outlines, velvety matte gouache texture, enclosed behind by soft green foliage. No text in the image."
+    },
+    {
+      "beat_id": "BEAT_13",
+      "spoken_cue": "ఆయన వెంటనే ఆకాశంలో వీణ మీటుతూ తిరిగే నారద మహర్షిని ఆపి అడిగారు...",
+      "prompt": "Minimalist lineless digital gouache illustration in Style 08. Sage Narada with a joyful smile, topknot hair, and saffron-and-white robes stands gracefully on a soft cream cloud, cradling his ornate carved wooden veena. Purely lineless painting, zero black outlines, velvety matte gouache texture, calm sky-blue backdrop with 45% negative space. No text in the image."
+    },
+    {
+      "beat_id": "BEAT_14",
+      "spoken_cue": "నారద మునీ! ఈ భూమ్మీద ఇలాంటి ఒక ultimate hero నిజంగా ఉన్నారా? ఉంటే ఆయన కథ నాకు చెప్పవా? అని!",
+      "prompt": "Medium close-up lineless digital gouache illustration in Style 08. Under the shade of one leafy banyan tree, Sage Valmiki leans forward with folded hands asking his eager question, while Sage Narada listens attentively holding his veena. Purely lineless painting, zero black outlines, velvety matte gouache texture, clean soft-green forest backdrop. No text in the image."
+    },
+    {
+      "beat_id": "BEAT_15",
+      "spoken_cue": "అప్పుడు నారద మహర్షి చిరునవ్వుతో... అరెరే! భలే ప్రశ్న అడిగావు వాల్మీకీ! అలాంటి మహావీరుడు నిజంగానే ఉన్నాడు! జాగ్రత్తగా విను!",
+      "prompt": "Close-up lineless digital gouache character portrait in Style 08. Sage Narada beams with a delighted, knowing smile, plucking the strings of his golden-wood veena with one hand and raising a finger in excitement as he prepares to tell the epic story. Purely lineless painting, zero black outlines, velvety matte gouache texture, warm golden-cream backdrop. No text in the image."
+    },
+    {
+      "beat_id": "BEAT_16",
+      "spoken_cue": "చాలా వేల సంవత్సరాల క్రితం, ఈ భూమ్మీద అయోధ్య అనే ఒక grand royal city ఉండేది!",
+      "prompt": "Minimalist lineless digital gouache illustration in Style 08. Straight-on eye-level front elevation of Ayodhya's grand golden-sandstone royal entrance gatehouse with carved arches, rounded domes, and fluttering saffron flags on a single shallow foreground stage. Purely lineless painting, zero black outlines, velvety matte gouache texture, calm pastel morning sky with 45% negative space. No text in the image."
+    },
+    {
+      "beat_id": "BEAT_17",
+      "spoken_cue": "ఆ city ఎంత glorious గా ఉండేదంటే, స్వర్గంలో ఉండే దేవతల రాజధాని కూడా అయోధ్య ముందు చిన్నబోయేదట!",
+      "prompt": "Minimalist lineless digital gouache illustration in Style 08. Luminous, sun-kissed golden palace domes and ornate sandstone spires of Ayodhya shining brightly above soft, billowy cream clouds on a single shallow foreground plane. Purely lineless painting, zero black outlines, velvety matte gouache grain, warm celestial gold and pastel blue sky. No text in the image."
+    },
+    {
+      "beat_id": "BEAT_18",
+      "spoken_cue": "చుట్టూ ఎత్తైన కంచుకోట గోడలు...",
+      "prompt": "Minimalist lineless digital gouache architectural illustration in Style 08. Straight-on eye-level view of massive, impenetrable bronze-and-golden-sandstone fortress rampart walls with ornate battlements and a single watchtower pavilion on a shallow foreground stage. Purely lineless painting, zero black outlines, velvety matte gouache texture, clean pastel sky above. No text in the image."
+    },
+    {
+      "beat_id": "BEAT_19",
+      "spoken_cue": "...బంగారు గోపురాలు...",
+      "prompt": "Close-up lineless digital gouache architectural illustration in Style 08. A gleaming, sculpted golden palace dome crowned with a shining kalasha finial, catching warm morning sunbeams against a clean, uncluttered pale-blue sky with 50% negative space. Purely lineless painting, zero black outlines, velvety matte gouache texture. No text in the image."
+    },
+    {
+      "beat_id": "BEAT_20",
+      "spoken_cue": "...రత్నాలు మెరిసే రాజమేడలు...",
+      "prompt": "Close-up lineless digital gouache illustration in Style 08. A carved cream-sandstone palace jharokha balcony window inlaid with gleaming ruby-red, emerald-green, and sapphire-blue gemstones along its arches and pillars. Purely lineless painting, zero black outlines, velvety matte gouache texture, clean warm-cream background. No text in the image."
+    },
+    {
+      "beat_id": "BEAT_21",
+      "spoken_cue": "...చాలా wide గా ఉండే royal roads!",
+      "prompt": "Minimalist lineless digital gouache illustration in Style 08. Flat eye-level view of a wide, spotless golden-sandstone royal courtyard avenue lined with carved stone flower planters in bloom, backed cleanly by a low palace garden wall and pale sky. Purely lineless painting, zero black outlines, zero vanishing-point tunnel, velvety matte gouache texture. No text in the image."
+    },
+    {
+      "beat_id": "BEAT_22",
+      "spoken_cue": "ఇక అక్కడి gardens లోకి అడుగుపెడితే... ఎటు చూసినా తీయటి మామిడి చెట్లు...",
+      "prompt": "Minimalist lineless digital gouache illustration in Style 08. A single lush, sweeping green mango tree with a sturdy textured trunk and branches heavy with ripe golden-orange mangoes on a patch of soft green grass. Purely lineless painting with individual hand-painted leaf strokes, zero black outlines, velvety matte paper grain, clean cream sky with 45% negative space. No text in the image."
+    },
+    {
+      "beat_id": "BEAT_23",
+      "spoken_cue": "...గులాబీ రంగు తామర కొలనులు, చల్లని గాలి!",
+      "prompt": "Minimalist lineless digital gouache illustration in Style 08. A calm stone-bordered garden pond filled with clear teal water, floating green lily pads, and blooming soft pink lotus flowers swaying gently in a cool breeze. Purely lineless painting, zero black outlines, velvety matte gouache texture, clean soft-green garden edge. No text in the image."
+    },
+    {
+      "beat_id": "BEAT_24",
+      "spoken_cue": "ఇక అయోధ్య గుర్రాలు ఎంత rocket speed తో పరిగెత్తేవంటే...",
+      "prompt": "Minimalist lineless digital gouache illustration in Style 08. Side-profile eye-level view of two sleek, powerful white royal horses with flowing manes and saffron-and-gold bridles galloping swiftly across a clean sandstone path. Purely lineless painting, zero black outlines, velvety matte dry-brush texture, isolated against an empty warm-peach sky. No text in the image."
+    },
+    {
+      "beat_id": "BEAT_25",
+      "spoken_cue": "...అడవిలో ఉండే జింకలు కూడా వాటి speed చూసి 'బాబోయ్, వీటితో మనం పందెం వేయలేం!' అని సిగ్గుపడి పారిపోయేవట!",
+      "prompt": "Minimalist lineless digital gouache illustration in Style 08. Two adorable spotted golden-brown forest deer with wide, comical, surprised eyes peeking shyly from behind a leafy green bush on a grassy meadow stage. Purely lineless painting, zero black outlines, velvety matte gouache texture, playful storybook charm, clean cream sky. No text in the image."
+    },
+    {
+      "beat_id": "BEAT_26",
+      "spoken_cue": "ఇక అక్కడి గజరాజులైతే ఎంత royal style తో నడిచేవంటే, మిగతా ఏనుగులన్నీ వాటిని చూసి salute కొట్టేవి!",
+      "prompt": "Minimalist lineless digital gouache illustration in Style 08. On a clean courtyard stage, a majestic grey royal elephant wearing an embroidered crimson-and-gold saddle cloth walks with regal pride, while a second elephant beside it raises its trunk cheerfully in a respectful salute. Purely lineless painting, zero black outlines, velvety matte gouache texture, uncluttered pastel sky. No text in the image."
+    },
+    {
+      "beat_id": "BEAT_27",
+      "spoken_cue": "మరి అక్కడి markets సంగతి వింటే మీరు ఇంకా ఆశ్చర్యపోతారు! ముత్యాలు...",
+      "prompt": "Close-up lineless digital gouache still-life illustration in Style 08. Luminous strands of pearlescent white pearls draping gracefully over a carved golden-brass bowl on a deep teal silk cloth. Purely lineless painting, zero black outlines, velvety matte chalky gouache texture, clean shallow backdrop with 45% negative space. No text in the image."
+    },
+    {
+      "beat_id": "BEAT_28",
+      "spoken_cue": "...పగడాలు, బంగారం కుప్పలు కుప్పలుగా ఉండేవి!",
+      "prompt": "Close-up lineless digital gouache still-life illustration in Style 08. Bright red coral necklaces and gleaming handcrafted gold bangles and coins arranged neatly on a velvet market tray. Purely lineless painting, zero black outlines, velvety matte gouache texture, warm sunlit highlights against a clean sand-cream backdrop. No text in the image."
+    },
+    {
+      "beat_id": "BEAT_29",
+      "spoken_cue": "కానీ అంత wealth ఉన్నా, అక్కడి వ్యాపారులు ఒక్క రూపాయి కూడా మోసం చేసేవాళ్లు కాదు.",
+      "prompt": "Medium close-up lineless digital gouache illustration in Style 08. A trustworthy, smiling Indian merchant in a neat saffron turban stands behind a clean wooden stall beside a perfectly balanced golden-brass weighing scale. Purely lineless painting, zero black outlines, velvety matte gouache texture, uncluttered warm cream backdrop. No text in the image."
+    },
+    {
+      "beat_id": "BEAT_30",
+      "spoken_cue": "అక్కడి పెద్దలు ఎప్పుడూ నిజం వైపే నిలబడేవాళ్లు. ఎవరికీ గర్వం ఉండేది కాదు!",
+      "prompt": "Medium close-up lineless digital gouache character illustration in Style 08. Two dignified, silver-haired Indian elders in fine cream-and-gold shawls bow slightly with folded hands and gentle, humble smiles without a trace of arrogance. Purely lineless painting, zero black outlines, velvety matte gouache texture, clean soft-sage backdrop. No text in the image."
+    },
+    {
+      "beat_id": "BEAT_31",
+      "spoken_cue": "ఇంతటి శక్తివంతమైన, అందమైన అయోధ్యను పరిపాలించే రాజు ఎవరో తెలుసా? ది గ్రేట్ మహారాజు దశరథుడు!",
+      "prompt": "Close-up lineless digital gouache royal portrait in Style 08. Maharaja Dasharatha, a noble, heroic ancient Indian king wearing an ornate golden crown (mukut), pearl necklaces, and a saffron-and-crimson royal shawl, smiling warmly with strength, wisdom, and fatherly kindness. Purely lineless painting, zero black outlines, velvety matte gouache texture, glowing warm golden-cream backdrop. No text in the image."
+    },
+    {
+      "beat_id": "BEAT_32",
+      "spoken_cue": "దశరథ మహారాజు ఎంత గొప్పగా పాలించేవారంటే... ఆ రాజ్యంలో దొంగతనాలు, అబద్ధాలు, ఆకలి బాధలు అసలు కనిపించేవే కాదు!",
+      "prompt": "Medium close-up lineless digital gouache illustration in Style 08. Outside a warm terracotta-plaster home doorway with marigold garlands, a smiling family shares fresh fruits, grains, and sweets from brass bowls in complete harmony and abundance. Purely lineless painting, zero black outlines, velvety matte gouache texture, calm pastel sky. No text in the image."
+    },
+    {
+      "beat_id": "BEAT_33",
+      "spoken_cue": "అయోధ్యలో వేడి అనేది కేవలం కాగుతున్న పాలల్లో మాత్రమే ఉండేదట, మనుషుల కోపంలో కాదు!",
+      "prompt": "Close-up lineless digital gouache still-life illustration in Style 08. A gleaming golden-brass pot filled with fresh white milk resting on a warm sandstone ledge, releasing gentle, swirling wisps of white steam into the morning air. Purely lineless painting, zero black outlines, velvety matte gouache texture, clean soft-peach backdrop with 50% negative space. No text in the image."
+    },
+    {
+      "beat_id": "BEAT_34",
+      "spoken_cue": "వంకరతనం అనేది కేవలం విల్లులలో మాత్రమే ఉండేదట, మనుషుల మనసుల్లో కాదు! వావ్... ఎంత గొప్ప పరిపాలన కదా అది?",
+      "prompt": "Close-up lineless digital gouache still-life illustration in Style 08. A finely sculpted, gracefully curved wooden royal bow with golden tips resting peacefully on a crimson silk cushion on a sandstone pedestal. Purely lineless painting, zero black outlines, velvety matte gouache texture, uncluttered warm cream backdrop with 50% negative space. No text in the image."
+    },
+    {
+      "beat_id": "BEAT_35",
+      "spoken_cue": "దశరథ మహారాజుకు కౌసల్య, కైకేయి, సుమిత్ర అనే ముగ్గురు రాణులు ఉండేవారు. అంతా ఎంతో సంతోషంగా సాగిపోతోంది...",
+      "prompt": "Medium close-up lineless digital gouache character illustration in Style 08. The three graceful queens of Ayodhya—Kausalya, Kaikeyi, and Sumitra—dressed in traditional crimson, saffron, and emerald silk sarees with delicate gold jewelry, smiling warmly together beside a carved sandstone pillar. Purely lineless painting, zero black outlines, velvety matte gouache texture, clean pastel sky. No text in the image."
+    },
+    {
+      "beat_id": "BEAT_36",
+      "spoken_cue": "కానీ, ఇక్కడే మహారాజు మనసులో ఒక పెద్ద వెలితి మొదలైంది! ఇంత పెద్ద సామ్రాజ్యం ఉంది...",
+      "prompt": "Medium close-up lineless digital gouache character portrait in Style 08. Maharaja Dasharatha in his golden crown stands quietly beside a carved sandstone palace archway at dusk, looking out thoughtfully with a soft, wistful sigh. Purely lineless painting, zero black outlines, velvety matte gouache texture, muted twilight-amber backdrop with generous negative space. No text in the image."
+    },
+    {
+      "beat_id": "BEAT_37",
+      "spoken_cue": "కానీ, దశరథ మహారాజుకు మాత్రం ఒక్క బిడ్డ కూడా లేరు!",
+      "prompt": "Close-up lineless digital gouache character portrait in Style 08 (matching watermarked_img_714860416424768992.png). The young Indian girl with dark pigtails and red ribbons rests her chin gently in her hands, looking down with tender empathy and soft sadness as she feels the king's sorrow. Purely lineless painting, zero black outlines, velvety matte gouache texture, soft cheek blush, muted slate-cream backdrop. No text in the image."
+    },
+    {
+      "beat_id": "BEAT_38",
+      "spoken_cue": "ఒకరోజు ఆయన తన మంత్రులను, రాజగురువైన వశిష్ఠ మహర్షిని పిలిచి ఎంతో బాధతో ఇలా అన్నారు—గురువుగారూ! నా తర్వాత వారసుడు లేకపోతే ఈ రాజ్యమంతా ఉండి ఏం లాభం?",
+      "prompt": "Medium close-up lineless digital gouache illustration in Style 08. Inside a serene sandstone royal hall, Maharaja Dasharatha leans forward with folded hands and an earnest, sorrowful expression, speaking to white-bearded Guru Vashishta seated calmly on a wooden seat. Purely lineless painting, zero black outlines, velvety matte gouache texture, clean sandstone wall backdrop. No text in the image."
+    },
+    {
+      "beat_id": "BEAT_39",
+      "spoken_cue": "అప్పుడు వశిష్ఠ మహర్షి చిరునవ్వుతో దశరథుడికి ఒక అద్భుతమైన పాత కథ చెప్పారు. మహారాజా! పూర్వం రోమపాదుడు అనే రాజు రాజ్యంలో వానలు లేక కరువు వచ్చినప్పుడు...",
+      "prompt": "Minimalist lineless digital gouache illustration in Style 08. King Romapada in a golden crown looks with concern at dry, parched ochre soil and a single wilted green plant under a pale, cloudless sky on a shallow foreground stage. Purely lineless painting, zero black outlines, velvety matte gouache texture, 45% clean sky negative space. No text in the image."
+    },
+    {
+      "beat_id": "BEAT_40",
+      "spoken_cue": "...అడవిలో తపస్సు చేసుకుంటున్న ఋష్యశృంగ మహర్షిని ఎంతో గౌరవంగా రాజ్యానికి తీసుకువచ్చారు.",
+      "prompt": "Minimalist lineless digital gouache illustration in Style 08. Young Sage Rishyashringa with matted hair, a gentle serene face, and simple saffron bark-cloth robes walks peacefully beside a leafy forest tree with a small deer beside him. Purely lineless painting, zero black outlines, velvety matte gouache texture, calm pastel sky. No text in the image."
+    },
+    {
+      "beat_id": "BEAT_41",
+      "spoken_cue": "ఆయన అడుగుపెట్టగానే కుండపోతగా వానలు కురిశాయి, ఆ రాజుకు మంచి కొడుకులు కూడా పుట్టారు!",
+      "prompt": "Minimalist lineless digital gouache illustration in Style 08. A friendly soft blue rain cloud showers cool, glistening raindrops onto vibrant fresh green sprouts and blooming flowers on a clean meadow stage. Purely lineless painting, zero black outlines, velvety matte gouache texture, joyful refreshing palette, 45% negative space. No text in the image."
+    },
+    {
+      "beat_id": "BEAT_42",
+      "spoken_cue": "కాబట్టి నువ్వు కూడా ఋష్యశృంగ మహర్షిని ఆహ్వానించి, ఆయన చేతుల మీదుగా పుత్రకామేష్టి యాగం జరిపించు! అని సలహా ఇచ్చారు.",
+      "prompt": "Close-up lineless digital gouache character portrait in Style 08. White-bearded Guru Vashishta smiles warmly with wise, encouraging eyes, raising his right hand in a reassuring blessing gesture against a clean, sunlit cream-sandstone backdrop. Purely lineless painting, zero black outlines, velvety matte gouache texture. No text in the image."
+    },
+    {
+      "beat_id": "BEAT_43",
+      "spoken_cue": "వశిష్ఠుల వారి మాట వినగానే దశరథ మహారాజు కళ్లలో కొత్త ఉత్సాహం మెరిసింది! వెంటనే ఆయన స్వయంగా వెళ్లి ఋష్యశృంగ మహర్షిని అయోధ్యకు తీసుకువచ్చారు.",
+      "prompt": "Medium close-up lineless digital gouache illustration in Style 08. Maharaja Dasharatha beams with renewed hope and devotion as he welcomes young Sage Rishyashringa with folded hands at Ayodhya's sandstone courtyard gate. Purely lineless painting, zero black outlines, velvety matte gouache texture, warm sunlit morning sky. No text in the image."
+    },
+    {
+      "beat_id": "BEAT_44",
+      "spoken_cue": "ఎందరో పండితులు, రుత్విక్కులతో కలిసి ఎంతో వైభవంగా యాగం మొదలుపెట్టారు!",
+      "prompt": "Medium close-up lineless digital gouache illustration in Style 08. Seated beside a carved brick Yaga fire altar, Sage Rishyashringa and Maharaja Dasharatha pour sacred ghee from a wooden ladle into bright, golden-orange flames surrounded by marigold flowers and brass vessels. Purely lineless painting, zero black outlines, velvety matte gouache texture, clean cream pavilion backdrop. No text in the image."
+    },
+    {
+      "beat_id": "BEAT_45",
+      "spoken_cue": "కానీ ఛాంప్స్... ఆ యాగం జరుగుతున్న సరిగ్గా అదే సమయంలో, అటు ఆకాశంలో దేవతలందరూ ఒక పెద్ద trouble లో పడి...",
+      "prompt": "Minimalist lineless digital gouache illustration in Style 08. High amidst twilight-indigo and golden clouds on a shallow stage, celestial Devas in golden crowns confer anxiously with worried expressions. Purely lineless painting, zero black outlines, velvety matte gouache texture, 45% clean starry-sky negative space. No text in the image."
+    },
+    {
+      "beat_id": "BEAT_46",
+      "spoken_cue": "...బ్రహ్మదేవుడి దగ్గరకు పరిగెత్తుకుంటూ వెళ్లారు!",
+      "prompt": "Minimalist lineless digital gouache illustration in Style 08. Four-faced Lord Brahma seated calmly on a large blooming pink lotus flower listens attentively as celestial Devas bow before him with folded hands amidst soft golden clouds. Purely lineless painting, zero black outlines, velvety matte gouache texture, clean pastel-indigo sky. No text in the image."
+    },
+    {
+      "beat_id": "BEAT_47",
+      "spoken_cue": "అసలు దేవతలకు వచ్చిన ఆ పెద్ద problem ఏంటి? ఆ యాగం నుండి ఏం బయటకు రాబోతోంది? అది next episode లో చూద్దాం!",
+      "prompt": "Medium close-up lineless digital gouache character portrait in Style 08 (matching watermarked_img_714860416424768992.png). The cheerful Indian father and his young daughter (dark pigtails tied with red ribbons, terracotta-and-saffron wrap) lean forward together with wide, excited eyes and playful, mysterious smiles teasing a big secret for Episode 2. Purely lineless painting, zero black outlines, velvety matte gouache texture, warm glow on a clean twilight-peach backdrop. No text in the image."
+    }
+  ]
+}

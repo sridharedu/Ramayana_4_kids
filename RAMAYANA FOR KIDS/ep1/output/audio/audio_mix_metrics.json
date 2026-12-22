@@ -1,0 +1,14 @@
+{
+  "loudnorm_gain_db": 2.17,
+  "narration_active_rms_dbfs": -15.06,
+  "music_under_speech_rms_dbfs": -37.35,
+  "music_in_pauses_rms_dbfs": -28.81,
+  "music_branding_card_rms_dbfs": -20.69,
+  "music_end_screen_rms_dbfs": -24.99,
+  "speech_to_music_margin_db": 22.3,
+  "pause_dynamic_lift_db": 8.55,
+  "branding_card_lift_db": 16.67,
+  "end_screen_lift_db": 12.36,
+  "active_speech_frames": 4079,
+  "pause_frames": 1519
+}

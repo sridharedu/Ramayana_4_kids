@@ -1,0 +1,28 @@
+ffmpeg version 9.1-full_build-www.gyan.dev Copyright (c) 2000-2026 the FFmpeg developers
+  built with gcc 16.2.0 (Rev6, Built by MSYS2 project)
+  configuration: --enable-gpl --enable-version3 --enable-static --disable-w32threads --disable-autodetect --enable-cairo --enable-fontconfig --enable-iconv --enable-gnutls --enable-lcms2 --enable-libxml2 --enable-gmp --enable-bzlib --enable-lzma --enable-libsnappy --enable-zlib --enable-libcurl --enable-librabbitmq --enable-librist --enable-libsrt --enable-libssh --enable-libzmq --enable-avisynth --enable-libbluray --enable-libcaca --enable-libdvdnav --enable-libdvdread --enable-sdl2 --enable-vapoursynth --enable-libaribb24 --enable-libaribcaption --enable-libdav1d --enable-libdavs2 --enable-liblcevc-dec --enable-libopenjpeg --enable-libquirc --enable-libuavs3d --enable-libxevd --enable-libzvbi --enable-libastcenc --enable-liboapv --enable-libqrencode --enable-librav1e --enable-libsvtav1 --enable-libvvenc --enable-libwebp --enable-libx264 --enable-libx265 --enable-libxavs2 --enable-libxeve --enable-libxvid --enable-libaom --enable-libjxl --enable-libsvtjpegxs --enable-libvpx --enable-mediafoundation --enable-libass --enable-frei0r --enable-libfreetype --enable-libfribidi --enable-libharfbuzz --enable-liblensfun --enable-libopencolorio --enable-libvidstab --enable-libvmaf --enable-libzimg --enable-amf --enable-cuda-llvm --enable-cuvid --enable-dxva2 --enable-d3d11va --enable-d3d12va --enable-ffnvcodec --enable-libvpl --enable-nvdec --enable-nvenc --enable-vaapi --enable-vulkan --enable-libplacebo --enable-opencl --enable-libcdio --enable-openal --enable-libgme --enable-libmodplug --enable-libopenmpt --enable-libopencore-amrwb --enable-libmp3lame --enable-libshine --enable-libtheora --enable-libtwolame --enable-libvo-amrwbenc --enable-libcodec2 --enable-libilbc --enable-libgsm --enable-liblc3 --enable-libopencore-amrnb --enable-libopus --enable-libspeex --enable-libvorbis --enable-ladspa --enable-libbs2b --enable-libflite --enable-libmysofa --enable-librubberband --enable-libsoxr --enable-chromaprint --enable-whisper
+  libavutil      61. 19.100 / 61. 19.100
+  libavcodec     63. 24.100 / 63. 24.100
+  libavformat    63. 16.100 / 63. 16.100
+  libavdevice    63.  5.100 / 63.  5.100
+  libavfilter    12.  8.100 / 12.  8.100
+  libswscale     10.  5.100 / 10.  5.100
+  libswresample   7.  6.100 /  7.  6.100
+Input #0, image2pipe, from 'fd:':
+  Duration: N/A, bitrate: N/A
+  Stream #0:0: Video: mjpeg (Baseline), yuvj420p(pc, bt470bg/unknown/unknown), 1920x1080 [SAR 1:1 DAR 16:9], 60 fps, 60 tbr, 60 tbn
+Stream mapping:
+  Stream #0:0 -> #0:0 (mjpeg (native) -> h264 (h264_amf))
+[swscaler @ 000001b05654d000] deprecated pixel format used, make sure you did set range correctly
+[h264_amf @ 000001b05871cd40] VBAQ is not supported by cqp Rate Control Method, automatically disabled
+Output #0, mp4, to 'C:\Users\sridh\Documents\MY WORLD\storypulse-studio\RAMAYANA FOR KIDS\ep1\output\segments\BEAT_25_ee0d8be14363dec2.tmp.mp4':
+  Metadata:
+    encoder         : Lavf63.16.100
+  Stream #0:0: Video: h264 (avc1 / 0x31637661), yuv420p(pc, bt470bg/unknown/unknown, progressive), 1920x1080 [SAR 1:1 DAR 16:9], q=2-31, 60 fps, 15360 tbn
+    Metadata:
+      encoder         : Lavc63.24.100 h264_amf
+    Side data:
+      ICC Profile: (456 bytes)
+frame=   18 fps=0.0 q=-0.0 size=       0KiB time=00:00:00.28 bitrate=   1.4kbits/s speed=0.562x elapsed=0:00:00.50    frame=   25 fps= 25 q=-0.0 size=       0KiB time=00:00:00.40 bitrate=   1.0kbits/s speed=0.398x elapsed=0:00:01.00    frame=   34 fps= 22 q=-0.0 size=     256KiB time=00:00:00.55 bitrate=3813.7kbits/s speed=0.362x elapsed=0:00:01.52    frame=   42 fps= 21 q=-0.0 size=     256KiB time=00:00:00.68 bitrate=3069.6kbits/s speed=0.338x elapsed=0:00:02.02    frame=   49 fps= 19 q=-0.0 size=     256KiB time=00:00:00.80 bitrate=2621.9kbits/s speed=0.315x elapsed=0:00:02.53    frame=   56 fps= 18 q=-0.0 size=     512KiB time=00:00:00.91 bitrate=4576.0kbits/s speed= 0.3x elapsed=0:00:03.05    frame=   62 fps= 17 q=-0.0 size=     768KiB time=00:00:01.01 bitrate=6188.7kbits/s speed=0.285x elapsed=0:00:03.56    frame=   69 fps= 17 q=-0.0 size=    1024KiB time=00:00:01.13 bitrate=7402.1kbits/s speed=0.278x elapsed=0:00:04.07    frame=   76 fps= 17 q=-0.0 size=    1280KiB time=00:00:01.25 bitrate=8388.9kbits/s speed=0.272x elapsed=0:00:04.58    frame=   85 fps= 17 q=-0.0 size=    1280KiB time=00:00:01.40 bitrate=7490.1kbits/s speed=0.274x elapsed=0:00:05.10    frame=   93 fps= 17 q=-0.0 size=    1536KiB time=00:00:01.53 bitrate=8206.5kbits/s speed=0.273x elapsed=0:00:05.61    frame=  100 fps= 16 q=-0.0 size=    1792KiB time=00:00:01.65 bitrate=8897.2kbits/s speed=0.27x elapsed=0:00:06.11    frame=  108 fps= 16 q=-0.0 size=    1792KiB time=00:00:01.78 bitrate=8232.0kbits/s speed=0.27x elapsed=0:00:06.61    [mp4 @ 000001b058a8ecc0] Starting second pass: moving the moov atom to the beginning of the file
+[out#0/mp4 @ 000001b0564a2d00] video:2097KiB audio:0KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: 0.083973%
+frame=  112 fps= 17 q=-0.0 Lsize=    2099KiB time=00:00:01.85 bitrate=9292.6kbits/s speed=0.276x elapsed=0:00:06.70    
