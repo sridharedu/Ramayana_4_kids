@@ -1,0 +1,17 @@
+{
+  "name": "ramayana-for-kids-storybook",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Ramayana for Kids (eeZstories) — HTML5 Canvas 2D storybook stage and episode previewer",
+  "scripts": {
+    "dev": "node server.js",
+    "start": "node server.js",
+    "test": "node --test lib/episode.test.js lib/audioMix.test.js",
+    "build": "node --check server.js && node --check lib/episode.js && node --check lib/audioMix.js && node --check lib/audioMixRunner.js && node --check scripts/build_ayodhya_mix.js && node --check public/audioMixLab.js && node --check public/player.js && node --check public/stage/stage.js",
+    "lint": "node --check server.js && node --check lib/episode.js && node --check lib/episode.test.js && node --check lib/audioMix.js && node --check lib/audioMixRunner.js && node --check lib/audioMix.test.js && node --check scripts/build_ayodhya_mix.js && node --check public/audioMixLab.js && node --check public/player.js && node --check public/stage/stage.js"
+  },
+  "dependencies": {
+    "express": "^5.3.0"
+  }
+}
