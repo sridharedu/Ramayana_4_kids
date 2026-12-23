@@ -3,6 +3,10 @@
     panel: document.getElementById('audioMixPanel'),
     subtitle: document.getElementById('mixSubtitle'),
     scopeBody: document.getElementById('mixScopeBody'),
+    download4kLink: document.getElementById('download4kLink'),
+    stageDownload4kLink: document.getElementById('stageDownload4kLink'),
+    render4kBtn: document.getElementById('render4kBtn'),
+    stageRender4kBtn: document.getElementById('stageRender4kBtn'),
     downloadMp4Link: document.getElementById('downloadMp4Link'),
     downloadWavLink: document.getElementById('downloadWavLink'),
     downloadMp3Link: document.getElementById('downloadMp3Link'),
@@ -336,6 +340,22 @@
       : `The bed uses <strong>Bumba Crossing</strong> (<span class="mono">${bgmDurStr}</span>) with zero looping`;
     els.scopeBody.innerHTML = `<code>WAV-1.wav</code> (<span class="mono">${narrDur.toFixed(1)}s</span>) carries the full Episode 1 Telugu narration (<span class="mono">BEAT_01–BEAT_47</span>), synced to the continuous timeline with the 5s branding card break excluded. ${loopSentence}, plus a <span class="mono">${fIn}s</span> fade-in, <span class="mono">${tail}s</span> tail, and <span class="mono">${fOut}s</span> fade-out.`;
 
+    if (data.sources?.download_4k_url) {
+      const sizeStr = data.master_4k_bytes ? ` (${fmtMb(data.master_4k_bytes)})` : '';
+      if (els.download4kLink) {
+        els.download4kLink.href = data.sources.download_4k_url;
+        els.download4kLink.textContent = `Download 4K 60fps${sizeStr}`;
+        els.download4kLink.hidden = false;
+      }
+      if (els.stageDownload4kLink) {
+        els.stageDownload4kLink.href = data.sources.download_4k_url;
+        els.stageDownload4kLink.textContent = `Download 4K 60fps${sizeStr}`;
+        els.stageDownload4kLink.hidden = false;
+      }
+    } else {
+      if (els.download4kLink) els.download4kLink.hidden = true;
+      if (els.stageDownload4kLink) els.stageDownload4kLink.hidden = true;
+    }
     if (data.sources?.download_mp4_url && els.downloadMp4Link) {
       els.downloadMp4Link.href = data.sources.download_mp4_url;
       els.downloadMp4Link.removeAttribute('aria-disabled');
@@ -354,8 +374,9 @@
       els.downloadMp3Link.removeAttribute('aria-disabled');
     }
 
-    const mp4SizeTxt = m.preview_mp4_bytes ? `MP4 ${fmtMb(m.preview_mp4_bytes)} · ` : '';
-    els.sizeMeta.textContent = `${mp4SizeTxt}WAV ${fmtMb(m.master_wav_bytes)} · MP3 ${fmtMb(m.master_mp3_bytes)}`;
+    const k4SizeTxt = data.master_4k_bytes ? `4K ${fmtMb(data.master_4k_bytes)} · ` : '';
+    const mp4SizeTxt = m.preview_mp4_bytes ? `720p ${fmtMb(m.preview_mp4_bytes)} · ` : '';
+    els.sizeMeta.textContent = `${k4SizeTxt}${mp4SizeTxt}WAV ${fmtMb(m.master_wav_bytes)} · MP3 ${fmtMb(m.master_mp3_bytes)}`;
 
     const kpis = [
       ['Integrated Loudness', m.integrated_lufs != null ? `${Number(m.integrated_lufs).toFixed(1)} LUFS` : '—', 'Target -14.0 LUFS'],
@@ -580,6 +601,89 @@
     if (els.panel.classList.contains('open')) drawWaveform();
   });
 
+  let render4kPollTimer = null;
+
+  function apply4kButtonState(status) {
+    const exists = Boolean(status?.exists && status?.download_4k_url);
+    const running = status?.status === 'running';
+    const sizeStr = status?.bytes ? ` (${fmtMb(status.bytes)})` : '';
+
+    if (els.download4kLink) {
+      els.download4kLink.hidden = !exists || running;
+      if (exists) {
+        els.download4kLink.href = status.download_4k_url;
+        els.download4kLink.textContent = `Download 4K 60fps${sizeStr}`;
+      }
+    }
+    if (els.stageDownload4kLink) {
+      els.stageDownload4kLink.hidden = !exists || running;
+      if (exists) {
+        els.stageDownload4kLink.href = status.download_4k_url;
+        els.stageDownload4kLink.textContent = `Download 4K 60fps${sizeStr}`;
+      }
+    }
+
+    const btnLabel = running
+      ? `Rendering 4K (${status.completed || 0}/${status.total || 47})...`
+      : status?.status === 'error'
+        ? 'Retry Render 4K'
+        : 'Render 4K 60fps';
+
+    for (const btn of [els.render4kBtn, els.stageRender4kBtn]) {
+      if (!btn) continue;
+      btn.hidden = exists && !running;
+      btn.disabled = running;
+      btn.textContent = btnLabel;
+    }
+
+    if (running && !render4kPollTimer) {
+      render4kPollTimer = window.setInterval(poll4kStatus, 4000);
+    } else if (!running && render4kPollTimer) {
+      window.clearInterval(render4kPollTimer);
+      render4kPollTimer = null;
+    }
+  }
+
+  async function poll4kStatus() {
+    try {
+      const res = await fetch('/api/render-4k/status', { cache: 'no-store' });
+      if (!res.ok) return;
+      const status = await res.json();
+      apply4kButtonState(status);
+      if (status.status === 'done' && status.exists) {
+        setStatus(`4K 60fps master ready (${fmtMb(status.bytes)}).`, 'success');
+      } else if (status.status === 'error') {
+        setStatus(`4K render failed: ${status.error || 'Unknown error'}`, 'error');
+      }
+    } catch {
+      // ignore transient network check
+    }
+  }
+
+  async function trigger4kRender() {
+    for (const btn of [els.render4kBtn, els.stageRender4kBtn]) {
+      if (btn) {
+        btn.disabled = true;
+        btn.textContent = 'Starting 4K...';
+      }
+    }
+    setStatus('Rendering full 4K 60fps master in background (~7–9 min)...', 'muted');
+    try {
+      const res = await fetch('/api/render-4k', { method: 'POST' });
+      const status = await res.json();
+      apply4kButtonState(status);
+    } catch (err) {
+      setStatus(`Failed to start 4K render: ${err.message}`, 'error');
+      poll4kStatus();
+    }
+  }
+
+  if (els.render4kBtn) els.render4kBtn.addEventListener('click', trigger4kRender);
+  if (els.stageRender4kBtn) els.stageRender4kBtn.addEventListener('click', trigger4kRender);
+
+  // Check 4K status on initial page load so Stage button is always accurate
+  poll4kStatus();
+
   // Global hooks used by player.js when switching tabs
   window.pauseAudioMixLab = pause;
   window.onAudioMixTabOpen = () => {
@@ -588,5 +692,6 @@
     } else {
       drawWaveform();
     }
+    poll4kStatus();
   };
 })();

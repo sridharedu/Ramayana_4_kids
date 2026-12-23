@@ -8,8 +8,9 @@
     "dev": "node server.js",
     "start": "node server.js",
     "test": "node --test lib/episode.test.js lib/audioMix.test.js",
-    "build": "node --check server.js && node --check lib/episode.js && node --check lib/audioMix.js && node --check lib/audioMixRunner.js && node --check scripts/build_ayodhya_mix.js && node --check public/audioMixLab.js && node --check public/player.js && node --check public/stage/stage.js",
-    "lint": "node --check server.js && node --check lib/episode.js && node --check lib/episode.test.js && node --check lib/audioMix.js && node --check lib/audioMixRunner.js && node --check lib/audioMix.test.js && node --check scripts/build_ayodhya_mix.js && node --check public/audioMixLab.js && node --check public/player.js && node --check public/stage/stage.js"
+    "render:4k": "node scripts/render_ep1_4k60.js",
+    "build": "node --check server.js && node --check lib/episode.js && node --check lib/audioMix.js && node --check lib/audioMixRunner.js && node --check scripts/build_ayodhya_mix.js && node --check scripts/render_ep1_4k60.js && node --check public/audioMixLab.js && node --check public/player.js && node --check public/stage/stage.js",
+    "lint": "node --check server.js && node --check lib/episode.js && node --check lib/episode.test.js && node --check lib/audioMix.js && node --check lib/audioMixRunner.js && node --check lib/audioMix.test.js && node --check scripts/build_ayodhya_mix.js && node --check scripts/render_ep1_4k60.js && node --check public/audioMixLab.js && node --check public/player.js && node --check public/stage/stage.js"
   },
   "dependencies": {
     "express": "^5.3.0"

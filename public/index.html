@@ -1200,6 +1200,10 @@
           <div class="meta-inline" id="episodeMetaInline">
             <span>Loading episode manifest...</span>
           </div>
+          <div style="display:flex;align-items:center;gap:8px">
+            <a class="btn btn-primary" id="stageDownload4kLink" href="/output/bala_kanda_ep01_4k_60fps.mp4?download=1" download="bala_kanda_ep01_4k_60fps.mp4" style="min-height:30px;padding:4px 12px;font-size:12px" hidden>Download 4K 60fps</a>
+            <button type="button" class="btn btn-primary" id="stageRender4kBtn" style="min-height:30px;padding:4px 12px;font-size:12px" hidden>Render 4K 60fps</button>
+          </div>
         </div>
 
         <div class="stage-wrap">
@@ -1298,7 +1302,9 @@
             </div>
           </div>
           <div class="mix-hero-actions">
-            <a class="btn btn-primary" id="downloadMp4Link" href="#" download="ep1_full_bumba_mix.mp4">Download Video (MP4)</a>
+            <a class="btn btn-primary" id="download4kLink" href="/output/bala_kanda_ep01_4k_60fps.mp4?download=1" download="bala_kanda_ep01_4k_60fps.mp4" hidden>Download 4K 60fps (MP4)</a>
+            <button type="button" class="btn btn-primary" id="render4kBtn" hidden>Render 4K 60fps</button>
+            <a class="btn" id="downloadMp4Link" href="#" download="ep1_full_bumba_mix.mp4">Download 720p Preview</a>
             <a class="btn" id="downloadWavLink" href="#" download="ep1_bumba_master_48k.wav">Download WAV (48 kHz)</a>
             <a class="btn" id="downloadMp3Link" href="#" download="ep1_bumba_master_320k.mp3">Download MP3 (320 kbps)</a>
           </div>
